@@ -1,0 +1,2055 @@
+{
+  "text": "Thank you for calling [ORGANIZATION] [ORGANIZATION] [ORGANIZATION] [ORGANIZATION]. If you know your party's extension, please dial [PHONE_NUMBER] followed by the extension number. If you would like to reach an [OCCUPATION] at any time. For [ORGANIZATION], press [PHONE_NUMBER]. For [ORGANIZATION], press [PHONE_NUMBER]. For [ORGANIZATION] [ORGANIZATION]. Wait while I transfer your call. Thank you for calling [ORGANIZATION], [ORGANIZATION] [ORGANIZATION]. This is [PERSON_NAME]. How can I help you today? Hi. I seen you guys had a new [DATE_INTERVAL] [ORGANIZATION] 3500. That was red. Okay. Are you trying to get on with a [OCCUPATION]? Yes. Okay, what is your first name? [PERSON_NAME]. [PERSON_NAME] [PERSON_NAME] [PERSON_NAME] [PERSON_NAME]. Perfect. Let me get you transferred over. Okay, thank you. This is [PERSON_NAME]. How can I assist you? Hey, I think you guys had a [DATE_INTERVAL] [ORGANIZATION] 3500 on Cardurus. I was wondering if you guys still had it. Let's see. What was your first and last name, sir? [PERSON_NAME]. [PERSON_NAME], how do you spel your last name? [PERSON_NAME] [PERSON_NAME] [PERSON_NAME] [PERSON_NAME]. Yep. All right. What price were they showing that at? [MONEY_AMOUNT]. [MONEY_AMOUNT]. It's a new truck. See if that one'still available. Went to a few trucks this weekend. They had it listed. At what price? [MONEY_AMOUNT]. [MONEY_AMOUNT] [PHONE_NUMBER]. Okay. Yeah, that's correct. Let me put my hands on the keys. Is there a phone number I can reach you back at [PHONE_NUMBER] [PHONE_NUMBER]. Okay, let me see if that's still available or you thinking about coming in and take a look at it tonight? It depends. You can send me some pictures of it. Okay. And that's your cell phone you just gave me? Yes. Okay, let me see what I can do here. See if it's still available. Okay, thanks. Okaye.",
+  "confidence": 0.89594346,
+  "audio_duration": 188,
+  "words": [
+    {
+      "text": "Thank",
+      "start": 775,
+      "end": 863,
+      "confidence": 0.97131,
+      "speaker": null
+    },
+    {
+      "text": "you",
+      "start": 879,
+      "end": 983,
+      "confidence": 0.98397,
+      "speaker": null
+    },
+    {
+      "text": "for",
+      "start": 999,
+      "end": 1103,
+      "confidence": 0.9969,
+      "speaker": null
+    },
+    {
+      "text": "calling",
+      "start": 1119,
+      "end": 1351,
+      "confidence": 0.98769,
+      "speaker": null
+    },
+    {
+      "text": "[ORGANIZATION]",
+      "start": 1383,
+      "end": 1775,
+      "confidence": 0.60001,
+      "speaker": null
+    },
+    {
+      "text": "[ORGANIZATION]",
+      "start": 1815,
+      "end": 2199,
+      "confidence": 0.87434,
+      "speaker": null
+    },
+    {
+      "text": "[ORGANIZATION]",
+      "start": 2247,
+      "end": 2479,
+      "confidence": 0.66112,
+      "speaker": null
+    },
+    {
+      "text": "[ORGANIZATION].",
+      "start": 2527,
+      "end": 3143,
+      "confidence": 0.50283,
+      "speaker": null
+    },
+    {
+      "text": "If",
+      "start": 3319,
+      "end": 3559,
+      "confidence": 0.98916,
+      "speaker": null
+    },
+    {
+      "text": "you",
+      "start": 3567,
+      "end": 3639,
+      "confidence": 0.99152,
+      "speaker": null
+    },
+    {
+      "text": "know",
+      "start": 3647,
+      "end": 3743,
+      "confidence": 0.99677,
+      "speaker": null
+    },
+    {
+      "text": "your",
+      "start": 3759,
+      "end": 3911,
+      "confidence": 0.98665,
+      "speaker": null
+    },
+    {
+      "text": "party's",
+      "start": 3943,
+      "end": 4231,
+      "confidence": 0.54279,
+      "speaker": null
+    },
+    {
+      "text": "extension,",
+      "start": 4263,
+      "end": 4791,
+      "confidence": 0.98533,
+      "speaker": null
+    },
+    {
+      "text": "please",
+      "start": 4863,
+      "end": 5119,
+      "confidence": 0.99055,
+      "speaker": null
+    },
+    {
+      "text": "dial",
+      "start": 5167,
+      "end": 5399,
+      "confidence": 0.99282,
+      "speaker": null
+    },
+    {
+      "text": "[PHONE_NUMBER]",
+      "start": 5447,
+      "end": 5823,
+      "confidence": 0.98779,
+      "speaker": null
+    },
+    {
+      "text": "followed",
+      "start": 5919,
+      "end": 6247,
+      "confidence": 0.98875,
+      "speaker": null
+    },
+    {
+      "text": "by",
+      "start": 6271,
+      "end": 6407,
+      "confidence": 0.99799,
+      "speaker": null
+    },
+    {
+      "text": "the",
+      "start": 6431,
+      "end": 6591,
+      "confidence": 0.98925,
+      "speaker": null
+    },
+    {
+      "text": "extension",
+      "start": 6623,
+      "end": 7103,
+      "confidence": 0.90215,
+      "speaker": null
+    },
+    {
+      "text": "number.",
+      "start": 7159,
+      "end": 7591,
+      "confidence": 0.99186,
+      "speaker": null
+    },
+    {
+      "text": "If",
+      "start": 7703,
+      "end": 7903,
+      "confidence": 0.99747,
+      "speaker": null
+    },
+    {
+      "text": "you",
+      "start": 7919,
+      "end": 8023,
+      "confidence": 0.99884,
+      "speaker": null
+    },
+    {
+      "text": "would",
+      "start": 8039,
+      "end": 8167,
+      "confidence": 0.94453,
+      "speaker": null
+    },
+    {
+      "text": "like",
+      "start": 8191,
+      "end": 8303,
+      "confidence": 0.99559,
+      "speaker": null
+    },
+    {
+      "text": "to",
+      "start": 8319,
+      "end": 8423,
+      "confidence": 0.99595,
+      "speaker": null
+    },
+    {
+      "text": "reach",
+      "start": 8439,
+      "end": 8567,
+      "confidence": 0.99476,
+      "speaker": null
+    },
+    {
+      "text": "an",
+      "start": 8591,
+      "end": 8751,
+      "confidence": 0.98894,
+      "speaker": null
+    },
+    {
+      "text": "[OCCUPATION]",
+      "start": 8783,
+      "end": 9555,
+      "confidence": 0.97863,
+      "speaker": null
+    },
+    {
+      "text": "at",
+      "start": 10095,
+      "end": 10431,
+      "confidence": 0.97468,
+      "speaker": null
+    },
+    {
+      "text": "any",
+      "start": 10463,
+      "end": 10607,
+      "confidence": 0.99389,
+      "speaker": null
+    },
+    {
+      "text": "time.",
+      "start": 10631,
+      "end": 11151,
+      "confidence": 0.93867,
+      "speaker": null
+    },
+    {
+      "text": "For",
+      "start": 11303,
+      "end": 11687,
+      "confidence": 0.98856,
+      "speaker": null
+    },
+    {
+      "text": "[ORGANIZATION],",
+      "start": 11751,
+      "end": 12095,
+      "confidence": 0.98034,
+      "speaker": null
+    },
+    {
+      "text": "press",
+      "start": 12175,
+      "end": 12415,
+      "confidence": 0.98805,
+      "speaker": null
+    },
+    {
+      "text": "[PHONE_NUMBER].",
+      "start": 12455,
+      "end": 12919,
+      "confidence": 0.9799,
+      "speaker": null
+    },
+    {
+      "text": "For",
+      "start": 13047,
+      "end": 13335,
+      "confidence": 0.96569,
+      "speaker": null
+    },
+    {
+      "text": "[ORGANIZATION],",
+      "start": 13375,
+      "end": 13791,
+      "confidence": 0.98636,
+      "speaker": null
+    },
+    {
+      "text": "press",
+      "start": 13903,
+      "end": 14223,
+      "confidence": 0.93467,
+      "speaker": null
+    },
+    {
+      "text": "[PHONE_NUMBER].",
+      "start": 14279,
+      "end": 14711,
+      "confidence": 0.9847,
+      "speaker": null
+    },
+    {
+      "text": "For",
+      "start": 14823,
+      "end": 15071,
+      "confidence": 0.98405,
+      "speaker": null
+    },
+    {
+      "text": "[ORGANIZATION]",
+      "start": 15103,
+      "end": 15535,
+      "confidence": 0.57815,
+      "speaker": null
+    },
+    {
+      "text": "[ORGANIZATION].",
+      "start": 15615,
+      "end": 16355,
+      "confidence": 0.99313,
+      "speaker": null
+    },
+    {
+      "text": "Wait",
+      "start": 18215,
+      "end": 18599,
+      "confidence": 0.99238,
+      "speaker": null
+    },
+    {
+      "text": "while",
+      "start": 18647,
+      "end": 18783,
+      "confidence": 0.99273,
+      "speaker": null
+    },
+    {
+      "text": "I",
+      "start": 18799,
+      "end": 18951,
+      "confidence": 0.98213,
+      "speaker": null
+    },
+    {
+      "text": "transfer",
+      "start": 18983,
+      "end": 19287,
+      "confidence": 0.99438,
+      "speaker": null
+    },
+    {
+      "text": "your",
+      "start": 19311,
+      "end": 19519,
+      "confidence": 0.97435,
+      "speaker": null
+    },
+    {
+      "text": "call.",
+      "start": 19567,
+      "end": 20155,
+      "confidence": 0.99494,
+      "speaker": null
+    },
+    {
+      "text": "Thank",
+      "start": 23255,
+      "end": 23543,
+      "confidence": 0.94419,
+      "speaker": null
+    },
+    {
+      "text": "you",
+      "start": 23559,
+      "end": 23663,
+      "confidence": 0.98941,
+      "speaker": null
+    },
+    {
+      "text": "for",
+      "start": 23679,
+      "end": 23807,
+      "confidence": 0.99484,
+      "speaker": null
+    },
+    {
+      "text": "calling",
+      "start": 23831,
+      "end": 24095,
+      "confidence": 0.97164,
+      "speaker": null
+    },
+    {
+      "text": "[ORGANIZATION],",
+      "start": 24135,
+      "end": 24535,
+      "confidence": 0.1389,
+      "speaker": null
+    },
+    {
+      "text": "[ORGANIZATION]",
+      "start": 24575,
+      "end": 24775,
+      "confidence": 0.97195,
+      "speaker": null
+    },
+    {
+      "text": "[ORGANIZATION].",
+      "start": 24815,
+      "end": 25063,
+      "confidence": 0.96982,
+      "speaker": null
+    },
+    {
+      "text": "This",
+      "start": 25119,
+      "end": 25263,
+      "confidence": 0.99754,
+      "speaker": null
+    },
+    {
+      "text": "is",
+      "start": 25279,
+      "end": 25431,
+      "confidence": 0.99423,
+      "speaker": null
+    },
+    {
+      "text": "[PERSON_NAME].",
+      "start": 25463,
+      "end": 25815,
+      "confidence": 0.98637,
+      "speaker": null
+    },
+    {
+      "text": "How",
+      "start": 25855,
+      "end": 25983,
+      "confidence": 0.99737,
+      "speaker": null
+    },
+    {
+      "text": "can",
+      "start": 25999,
+      "end": 26103,
+      "confidence": 0.99837,
+      "speaker": null
+    },
+    {
+      "text": "I",
+      "start": 26119,
+      "end": 26223,
+      "confidence": 0.99325,
+      "speaker": null
+    },
+    {
+      "text": "help",
+      "start": 26239,
+      "end": 26343,
+      "confidence": 0.99896,
+      "speaker": null
+    },
+    {
+      "text": "you",
+      "start": 26359,
+      "end": 26535,
+      "confidence": 0.99445,
+      "speaker": null
+    },
+    {
+      "text": "today?",
+      "start": 26575,
+      "end": 27155,
+      "confidence": 0.99238,
+      "speaker": null
+    },
+    {
+      "text": "Hi.",
+      "start": 28455,
+      "end": 28767,
+      "confidence": 0.71393,
+      "speaker": null
+    },
+    {
+      "text": "I",
+      "start": 28791,
+      "end": 28903,
+      "confidence": 0.76804,
+      "speaker": null
+    },
+    {
+      "text": "seen",
+      "start": 28919,
+      "end": 29023,
+      "confidence": 0.26394,
+      "speaker": null
+    },
+    {
+      "text": "you",
+      "start": 29039,
+      "end": 29143,
+      "confidence": 0.9781,
+      "speaker": null
+    },
+    {
+      "text": "guys",
+      "start": 29159,
+      "end": 29287,
+      "confidence": 0.92555,
+      "speaker": null
+    },
+    {
+      "text": "had",
+      "start": 29311,
+      "end": 29447,
+      "confidence": 0.94776,
+      "speaker": null
+    },
+    {
+      "text": "a",
+      "start": 29471,
+      "end": 29823,
+      "confidence": 0.97993,
+      "speaker": null
+    },
+    {
+      "text": "new",
+      "start": 29919,
+      "end": 30439,
+      "confidence": 0.98819,
+      "speaker": null
+    },
+    {
+      "text": "[DATE_INTERVAL]",
+      "start": 30567,
+      "end": 31055,
+      "confidence": 0.98357,
+      "speaker": null
+    },
+    {
+      "text": "[ORGANIZATION]",
+      "start": 31095,
+      "end": 31343,
+      "confidence": 0.9222,
+      "speaker": null
+    },
+    {
+      "text": "3500.",
+      "start": 31399,
+      "end": 31999,
+      "confidence": 0.96389,
+      "speaker": null
+    },
+    {
+      "text": "That",
+      "start": 32047,
+      "end": 32183,
+      "confidence": 0.97789,
+      "speaker": null
+    },
+    {
+      "text": "was",
+      "start": 32199,
+      "end": 32423,
+      "confidence": 0.98279,
+      "speaker": null
+    },
+    {
+      "text": "red.",
+      "start": 32479,
+      "end": 33075,
+      "confidence": 0.82127,
+      "speaker": null
+    },
+    {
+      "text": "Okay.",
+      "start": 35535,
+      "end": 36023,
+      "confidence": 0.76439,
+      "speaker": null
+    },
+    {
+      "text": "Are",
+      "start": 36079,
+      "end": 36223,
+      "confidence": 0.9933,
+      "speaker": null
+    },
+    {
+      "text": "you",
+      "start": 36239,
+      "end": 36391,
+      "confidence": 0.99393,
+      "speaker": null
+    },
+    {
+      "text": "trying",
+      "start": 36423,
+      "end": 36567,
+      "confidence": 0.99206,
+      "speaker": null
+    },
+    {
+      "text": "to",
+      "start": 36591,
+      "end": 36703,
+      "confidence": 0.99399,
+      "speaker": null
+    },
+    {
+      "text": "get",
+      "start": 36719,
+      "end": 36943,
+      "confidence": 0.98683,
+      "speaker": null
+    },
+    {
+      "text": "on",
+      "start": 36999,
+      "end": 37407,
+      "confidence": 0.90249,
+      "speaker": null
+    },
+    {
+      "text": "with",
+      "start": 37511,
+      "end": 37727,
+      "confidence": 0.98855,
+      "speaker": null
+    },
+    {
+      "text": "a",
+      "start": 37751,
+      "end": 37911,
+      "confidence": 0.90979,
+      "speaker": null
+    },
+    {
+      "text": "[OCCUPATION]?",
+      "start": 37943,
+      "end": 38755,
+      "confidence": 0.95213,
+      "speaker": null
+    },
+    {
+      "text": "Yes.",
+      "start": 39975,
+      "end": 40755,
+      "confidence": 0.43516,
+      "speaker": null
+    },
+    {
+      "text": "Okay,",
+      "start": 41055,
+      "end": 41559,
+      "confidence": 0.77383,
+      "speaker": null
+    },
+    {
+      "text": "what",
+      "start": 41607,
+      "end": 41743,
+      "confidence": 0.99935,
+      "speaker": null
+    },
+    {
+      "text": "is",
+      "start": 41759,
+      "end": 41887,
+      "confidence": 0.99125,
+      "speaker": null
+    },
+    {
+      "text": "your",
+      "start": 41911,
+      "end": 42071,
+      "confidence": 0.9934,
+      "speaker": null
+    },
+    {
+      "text": "first",
+      "start": 42103,
+      "end": 42271,
+      "confidence": 0.99912,
+      "speaker": null
+    },
+    {
+      "text": "name?",
+      "start": 42303,
+      "end": 42875,
+      "confidence": 0.99776,
+      "speaker": null
+    },
+    {
+      "text": "[PERSON_NAME].",
+      "start": 44495,
+      "end": 44927,
+      "confidence": 0.41165,
+      "speaker": null
+    },
+    {
+      "text": "[PERSON_NAME]",
+      "start": 44991,
+      "end": 45167,
+      "confidence": 0.98474,
+      "speaker": null
+    },
+    {
+      "text": "[PERSON_NAME]",
+      "start": 45191,
+      "end": 45447,
+      "confidence": 0.98938,
+      "speaker": null
+    },
+    {
+      "text": "[PERSON_NAME]",
+      "start": 45511,
+      "end": 45711,
+      "confidence": 0.9788,
+      "speaker": null
+    },
+    {
+      "text": "[PERSON_NAME].",
+      "start": 45743,
+      "end": 46315,
+      "confidence": 0.78644,
+      "speaker": null
+    },
+    {
+      "text": "Perfect.",
+      "start": 48695,
+      "end": 49215,
+      "confidence": 0.94941,
+      "speaker": null
+    },
+    {
+      "text": "Let",
+      "start": 49255,
+      "end": 49383,
+      "confidence": 0.97857,
+      "speaker": null
+    },
+    {
+      "text": "me",
+      "start": 49399,
+      "end": 49527,
+      "confidence": 0.97897,
+      "speaker": null
+    },
+    {
+      "text": "get",
+      "start": 49551,
+      "end": 49663,
+      "confidence": 0.98394,
+      "speaker": null
+    },
+    {
+      "text": "you",
+      "start": 49679,
+      "end": 49807,
+      "confidence": 0.98462,
+      "speaker": null
+    },
+    {
+      "text": "transferred",
+      "start": 49831,
+      "end": 50279,
+      "confidence": 0.98977,
+      "speaker": null
+    },
+    {
+      "text": "over.",
+      "start": 50327,
+      "end": 50487,
+      "confidence": 0.99877,
+      "speaker": null
+    },
+    {
+      "text": "Okay,",
+      "start": 50511,
+      "end": 51195,
+      "confidence": 0.81603,
+      "speaker": null
+    },
+    {
+      "text": "thank",
+      "start": 52175,
+      "end": 52503,
+      "confidence": 0.87606,
+      "speaker": null
+    },
+    {
+      "text": "you.",
+      "start": 52519,
+      "end": 53075,
+      "confidence": 0.93102,
+      "speaker": null
+    },
+    {
+      "text": "This",
+      "start": 74535,
+      "end": 74823,
+      "confidence": 0.9934,
+      "speaker": null
+    },
+    {
+      "text": "is",
+      "start": 74839,
+      "end": 74943,
+      "confidence": 0.95526,
+      "speaker": null
+    },
+    {
+      "text": "[PERSON_NAME].",
+      "start": 74959,
+      "end": 75151,
+      "confidence": 0.4492,
+      "speaker": null
+    },
+    {
+      "text": "How",
+      "start": 75183,
+      "end": 75327,
+      "confidence": 0.99767,
+      "speaker": null
+    },
+    {
+      "text": "can",
+      "start": 75351,
+      "end": 75463,
+      "confidence": 0.99806,
+      "speaker": null
+    },
+    {
+      "text": "I",
+      "start": 75479,
+      "end": 75583,
+      "confidence": 0.84486,
+      "speaker": null
+    },
+    {
+      "text": "assist",
+      "start": 75599,
+      "end": 75727,
+      "confidence": 0.99996,
+      "speaker": null
+    },
+    {
+      "text": "you?",
+      "start": 75751,
+      "end": 76315,
+      "confidence": 0.99906,
+      "speaker": null
+    },
+    {
+      "text": "Hey,",
+      "start": 77815,
+      "end": 78151,
+      "confidence": 0.9084,
+      "speaker": null
+    },
+    {
+      "text": "I",
+      "start": 78183,
+      "end": 78303,
+      "confidence": 0.98628,
+      "speaker": null
+    },
+    {
+      "text": "think",
+      "start": 78319,
+      "end": 78423,
+      "confidence": 0.72948,
+      "speaker": null
+    },
+    {
+      "text": "you",
+      "start": 78439,
+      "end": 78543,
+      "confidence": 0.99374,
+      "speaker": null
+    },
+    {
+      "text": "guys",
+      "start": 78559,
+      "end": 78687,
+      "confidence": 0.96896,
+      "speaker": null
+    },
+    {
+      "text": "had",
+      "start": 78711,
+      "end": 78847,
+      "confidence": 0.93438,
+      "speaker": null
+    },
+    {
+      "text": "a",
+      "start": 78871,
+      "end": 79451,
+      "confidence": 0.77558,
+      "speaker": null
+    },
+    {
+      "text": "[DATE_INTERVAL]",
+      "start": 79623,
+      "end": 80615,
+      "confidence": 0.9557,
+      "speaker": null
+    },
+    {
+      "text": "[ORGANIZATION]",
+      "start": 81235,
+      "end": 81643,
+      "confidence": 0.81513,
+      "speaker": null
+    },
+    {
+      "text": "3500",
+      "start": 81699,
+      "end": 82811,
+      "confidence": 0.97377,
+      "speaker": null
+    },
+    {
+      "text": "on",
+      "start": 83003,
+      "end": 83403,
+      "confidence": 0.54263,
+      "speaker": null
+    },
+    {
+      "text": "Cardurus.",
+      "start": 83459,
+      "end": 84051,
+      "confidence": 0.46448,
+      "speaker": null
+    },
+    {
+      "text": "I",
+      "start": 84123,
+      "end": 84235,
+      "confidence": 0.99307,
+      "speaker": null
+    },
+    {
+      "text": "was",
+      "start": 84235,
+      "end": 84347,
+      "confidence": 0.98943,
+      "speaker": null
+    },
+    {
+      "text": "wondering",
+      "start": 84371,
+      "end": 84539,
+      "confidence": 0.93907,
+      "speaker": null
+    },
+    {
+      "text": "if",
+      "start": 84547,
+      "end": 84619,
+      "confidence": 0.87222,
+      "speaker": null
+    },
+    {
+      "text": "you",
+      "start": 84627,
+      "end": 84675,
+      "confidence": 0.80382,
+      "speaker": null
+    },
+    {
+      "text": "guys",
+      "start": 84675,
+      "end": 84803,
+      "confidence": 0.2933,
+      "speaker": null
+    },
+    {
+      "text": "still",
+      "start": 84819,
+      "end": 84947,
+      "confidence": 0.90084,
+      "speaker": null
+    },
+    {
+      "text": "had",
+      "start": 84971,
+      "end": 85107,
+      "confidence": 0.88357,
+      "speaker": null
+    },
+    {
+      "text": "it.",
+      "start": 85131,
+      "end": 85695,
+      "confidence": 0.97987,
+      "speaker": null
+    },
+    {
+      "text": "Let's",
+      "start": 87235,
+      "end": 87859,
+      "confidence": 0.85001,
+      "speaker": null
+    },
+    {
+      "text": "see.",
+      "start": 87947,
+      "end": 88575,
+      "confidence": 0.96929,
+      "speaker": null
+    },
+    {
+      "text": "What",
+      "start": 89835,
+      "end": 90123,
+      "confidence": 0.99874,
+      "speaker": null
+    },
+    {
+      "text": "was",
+      "start": 90139,
+      "end": 90267,
+      "confidence": 0.99721,
+      "speaker": null
+    },
+    {
+      "text": "your",
+      "start": 90291,
+      "end": 90475,
+      "confidence": 0.99707,
+      "speaker": null
+    },
+    {
+      "text": "first",
+      "start": 90515,
+      "end": 90643,
+      "confidence": 0.96172,
+      "speaker": null
+    },
+    {
+      "text": "and",
+      "start": 90659,
+      "end": 90763,
+      "confidence": 0.98304,
+      "speaker": null
+    },
+    {
+      "text": "last",
+      "start": 90779,
+      "end": 90907,
+      "confidence": 0.99838,
+      "speaker": null
+    },
+    {
+      "text": "name,",
+      "start": 90931,
+      "end": 91067,
+      "confidence": 0.99808,
+      "speaker": null
+    },
+    {
+      "text": "sir?",
+      "start": 91091,
+      "end": 91655,
+      "confidence": 0.96903,
+      "speaker": null
+    },
+    {
+      "text": "[PERSON_NAME].",
+      "start": 93275,
+      "end": 93635,
+      "confidence": 0.52909,
+      "speaker": null
+    },
+    {
+      "text": "[PERSON_NAME],",
+      "start": 93675,
+      "end": 94255,
+      "confidence": 0.44931,
+      "speaker": null
+    },
+    {
+      "text": "how",
+      "start": 95155,
+      "end": 95419,
+      "confidence": 0.706,
+      "speaker": null
+    },
+    {
+      "text": "do",
+      "start": 95427,
+      "end": 95475,
+      "confidence": 0.71032,
+      "speaker": null
+    },
+    {
+      "text": "you",
+      "start": 95475,
+      "end": 95563,
+      "confidence": 0.97824,
+      "speaker": null
+    },
+    {
+      "text": "spel",
+      "start": 95579,
+      "end": 95723,
+      "confidence": 0.67494,
+      "speaker": null
+    },
+    {
+      "text": "your",
+      "start": 95739,
+      "end": 95843,
+      "confidence": 0.70342,
+      "speaker": null
+    },
+    {
+      "text": "last",
+      "start": 95859,
+      "end": 95987,
+      "confidence": 0.99751,
+      "speaker": null
+    },
+    {
+      "text": "name?",
+      "start": 96011,
+      "end": 96555,
+      "confidence": 0.9956,
+      "speaker": null
+    },
+    {
+      "text": "[PERSON_NAME]",
+      "start": 96715,
+      "end": 96987,
+      "confidence": 0.45583,
+      "speaker": null
+    },
+    {
+      "text": "[PERSON_NAME]",
+      "start": 97011,
+      "end": 97147,
+      "confidence": 0.98297,
+      "speaker": null
+    },
+    {
+      "text": "[PERSON_NAME]",
+      "start": 97171,
+      "end": 97283,
+      "confidence": 0.98763,
+      "speaker": null
+    },
+    {
+      "text": "[PERSON_NAME].",
+      "start": 97299,
+      "end": 97855,
+      "confidence": 0.8703,
+      "speaker": null
+    },
+    {
+      "text": "Yep.",
+      "start": 98715,
+      "end": 99455,
+      "confidence": 0.32868,
+      "speaker": null
+    },
+    {
+      "text": "All",
+      "start": 102115,
+      "end": 102499,
+      "confidence": 0.69931,
+      "speaker": null
+    },
+    {
+      "text": "right.",
+      "start": 102547,
+      "end": 103135,
+      "confidence": 0.65999,
+      "speaker": null
+    },
+    {
+      "text": "What",
+      "start": 110815,
+      "end": 111151,
+      "confidence": 0.99852,
+      "speaker": null
+    },
+    {
+      "text": "price",
+      "start": 111183,
+      "end": 111375,
+      "confidence": 0.99843,
+      "speaker": null
+    },
+    {
+      "text": "were",
+      "start": 111415,
+      "end": 111543,
+      "confidence": 0.90868,
+      "speaker": null
+    },
+    {
+      "text": "they",
+      "start": 111559,
+      "end": 111711,
+      "confidence": 0.99492,
+      "speaker": null
+    },
+    {
+      "text": "showing",
+      "start": 111743,
+      "end": 111951,
+      "confidence": 0.78527,
+      "speaker": null
+    },
+    {
+      "text": "that",
+      "start": 111983,
+      "end": 112127,
+      "confidence": 0.98361,
+      "speaker": null
+    },
+    {
+      "text": "at?",
+      "start": 112151,
+      "end": 112715,
+      "confidence": 0.98738,
+      "speaker": null
+    },
+    {
+      "text": "[MONEY_AMOUNT].",
+      "start": 114935,
+      "end": 115946,
+      "confidence": 0.79181,
+      "speaker": null
+    },
+    {
+      "text": "[MONEY_AMOUNT].",
+      "start": 116171,
+      "end": 117183,
+      "confidence": 0.79181,
+      "speaker": null
+    },
+    {
+      "text": "It's",
+      "start": 117279,
+      "end": 117527,
+      "confidence": 0.66424,
+      "speaker": null
+    },
+    {
+      "text": "a",
+      "start": 117551,
+      "end": 117735,
+      "confidence": 0.93827,
+      "speaker": null
+    },
+    {
+      "text": "new",
+      "start": 117775,
+      "end": 117951,
+      "confidence": 0.99293,
+      "speaker": null
+    },
+    {
+      "text": "truck.",
+      "start": 117983,
+      "end": 118555,
+      "confidence": 0.95205,
+      "speaker": null
+    },
+    {
+      "text": "See",
+      "start": 124495,
+      "end": 124783,
+      "confidence": 0.84941,
+      "speaker": null
+    },
+    {
+      "text": "if",
+      "start": 124799,
+      "end": 124951,
+      "confidence": 0.87307,
+      "speaker": null
+    },
+    {
+      "text": "that",
+      "start": 124983,
+      "end": 125127,
+      "confidence": 0.9486,
+      "speaker": null
+    },
+    {
+      "text": "one'still",
+      "start": 125151,
+      "end": 126135,
+      "confidence": 0.44687,
+      "speaker": null
+    },
+    {
+      "text": "available.",
+      "start": 126295,
+      "end": 126995,
+      "confidence": 0.95604,
+      "speaker": null
+    },
+    {
+      "text": "Went",
+      "start": 127735,
+      "end": 128071,
+      "confidence": 0.96284,
+      "speaker": null
+    },
+    {
+      "text": "to",
+      "start": 128103,
+      "end": 128247,
+      "confidence": 0.85566,
+      "speaker": null
+    },
+    {
+      "text": "a",
+      "start": 128271,
+      "end": 128383,
+      "confidence": 0.9831,
+      "speaker": null
+    },
+    {
+      "text": "few",
+      "start": 128399,
+      "end": 128719,
+      "confidence": 0.99481,
+      "speaker": null
+    },
+    {
+      "text": "trucks",
+      "start": 128807,
+      "end": 129095,
+      "confidence": 0.9856,
+      "speaker": null
+    },
+    {
+      "text": "this",
+      "start": 129135,
+      "end": 129311,
+      "confidence": 0.99625,
+      "speaker": null
+    },
+    {
+      "text": "weekend.",
+      "start": 129343,
+      "end": 130075,
+      "confidence": 0.98824,
+      "speaker": null
+    },
+    {
+      "text": "They",
+      "start": 142915,
+      "end": 143203,
+      "confidence": 0.71119,
+      "speaker": null
+    },
+    {
+      "text": "had",
+      "start": 143219,
+      "end": 143323,
+      "confidence": 0.80706,
+      "speaker": null
+    },
+    {
+      "text": "it",
+      "start": 143339,
+      "end": 143467,
+      "confidence": 0.96149,
+      "speaker": null
+    },
+    {
+      "text": "listed.",
+      "start": 143491,
+      "end": 143707,
+      "confidence": 0.97889,
+      "speaker": null
+    },
+    {
+      "text": "At",
+      "start": 143731,
+      "end": 143843,
+      "confidence": 0.97621,
+      "speaker": null
+    },
+    {
+      "text": "what",
+      "start": 143859,
+      "end": 144011,
+      "confidence": 0.9788,
+      "speaker": null
+    },
+    {
+      "text": "price?",
+      "start": 144043,
+      "end": 144615,
+      "confidence": 0.98796,
+      "speaker": null
+    },
+    {
+      "text": "[MONEY_AMOUNT].",
+      "start": 147715,
+      "end": 148737,
+      "confidence": 0.86397,
+      "speaker": null
+    },
+    {
+      "text": "[MONEY_AMOUNT]",
+      "start": 148964,
+      "end": 149873,
+      "confidence": 0.86397,
+      "speaker": null
+    },
+    {
+      "text": "[PHONE_NUMBER].",
+      "start": 150100,
+      "end": 151123,
+      "confidence": 0.86397,
+      "speaker": null
+    },
+    {
+      "text": "Okay.",
+      "start": 151259,
+      "end": 151683,
+      "confidence": 0.70984,
+      "speaker": null
+    },
+    {
+      "text": "Yeah,",
+      "start": 151739,
+      "end": 151971,
+      "confidence": 0.60553,
+      "speaker": null
+    },
+    {
+      "text": "that's",
+      "start": 152003,
+      "end": 152259,
+      "confidence": 0.75867,
+      "speaker": null
+    },
+    {
+      "text": "correct.",
+      "start": 152307,
+      "end": 153015,
+      "confidence": 0.70326,
+      "speaker": null
+    },
+    {
+      "text": "Let",
+      "start": 153955,
+      "end": 154267,
+      "confidence": 0.9987,
+      "speaker": null
+    },
+    {
+      "text": "me",
+      "start": 154291,
+      "end": 154499,
+      "confidence": 0.99892,
+      "speaker": null
+    },
+    {
+      "text": "put",
+      "start": 154547,
+      "end": 154755,
+      "confidence": 0.99896,
+      "speaker": null
+    },
+    {
+      "text": "my",
+      "start": 154795,
+      "end": 154947,
+      "confidence": 0.99912,
+      "speaker": null
+    },
+    {
+      "text": "hands",
+      "start": 154971,
+      "end": 155171,
+      "confidence": 0.99408,
+      "speaker": null
+    },
+    {
+      "text": "on",
+      "start": 155203,
+      "end": 155323,
+      "confidence": 0.99936,
+      "speaker": null
+    },
+    {
+      "text": "the",
+      "start": 155339,
+      "end": 155467,
+      "confidence": 0.99809,
+      "speaker": null
+    },
+    {
+      "text": "keys.",
+      "start": 155491,
+      "end": 155819,
+      "confidence": 0.97996,
+      "speaker": null
+    },
+    {
+      "text": "Is",
+      "start": 155907,
+      "end": 156083,
+      "confidence": 0.98346,
+      "speaker": null
+    },
+    {
+      "text": "there",
+      "start": 156099,
+      "end": 156179,
+      "confidence": 0.97338,
+      "speaker": null
+    },
+    {
+      "text": "a",
+      "start": 156187,
+      "end": 156283,
+      "confidence": 0.7486,
+      "speaker": null
+    },
+    {
+      "text": "phone",
+      "start": 156299,
+      "end": 156427,
+      "confidence": 0.62781,
+      "speaker": null
+    },
+    {
+      "text": "number",
+      "start": 156451,
+      "end": 156563,
+      "confidence": 0.64533,
+      "speaker": null
+    },
+    {
+      "text": "I",
+      "start": 156579,
+      "end": 156683,
+      "confidence": 0.97154,
+      "speaker": null
+    },
+    {
+      "text": "can",
+      "start": 156699,
+      "end": 156803,
+      "confidence": 0.95835,
+      "speaker": null
+    },
+    {
+      "text": "reach",
+      "start": 156819,
+      "end": 156971,
+      "confidence": 0.99145,
+      "speaker": null
+    },
+    {
+      "text": "you",
+      "start": 157003,
+      "end": 157147,
+      "confidence": 0.97809,
+      "speaker": null
+    },
+    {
+      "text": "back",
+      "start": 157171,
+      "end": 157307,
+      "confidence": 0.9953,
+      "speaker": null
+    },
+    {
+      "text": "at",
+      "start": 157331,
+      "end": 157895,
+      "confidence": 0.97162,
+      "speaker": null
+    },
+    {
+      "text": "[PHONE_NUMBER]",
+      "start": 159445,
+      "end": 160786,
+      "confidence": 0.78717,
+      "speaker": null
+    },
+    {
+      "text": "[PHONE_NUMBER].",
+      "start": 161084,
+      "end": 162425,
+      "confidence": 0.78717,
+      "speaker": null
+    },
+    {
+      "text": "Okay,",
+      "start": 164085,
+      "end": 164905,
+      "confidence": 0.53847,
+      "speaker": null
+    },
+    {
+      "text": "let",
+      "start": 165325,
+      "end": 165589,
+      "confidence": 0.99469,
+      "speaker": null
+    },
+    {
+      "text": "me",
+      "start": 165597,
+      "end": 165717,
+      "confidence": 0.99814,
+      "speaker": null
+    },
+    {
+      "text": "see",
+      "start": 165741,
+      "end": 165853,
+      "confidence": 0.99978,
+      "speaker": null
+    },
+    {
+      "text": "if",
+      "start": 165869,
+      "end": 165973,
+      "confidence": 0.99467,
+      "speaker": null
+    },
+    {
+      "text": "that's",
+      "start": 165989,
+      "end": 166197,
+      "confidence": 0.831,
+      "speaker": null
+    },
+    {
+      "text": "still",
+      "start": 166221,
+      "end": 166477,
+      "confidence": 0.99338,
+      "speaker": null
+    },
+    {
+      "text": "available",
+      "start": 166541,
+      "end": 166693,
+      "confidence": 0.99869,
+      "speaker": null
+    },
+    {
+      "text": "or",
+      "start": 166709,
+      "end": 166813,
+      "confidence": 0.68998,
+      "speaker": null
+    },
+    {
+      "text": "you",
+      "start": 166829,
+      "end": 166933,
+      "confidence": 0.97159,
+      "speaker": null
+    },
+    {
+      "text": "thinking",
+      "start": 166949,
+      "end": 167077,
+      "confidence": 0.81823,
+      "speaker": null
+    },
+    {
+      "text": "about",
+      "start": 167101,
+      "end": 167237,
+      "confidence": 0.9921,
+      "speaker": null
+    },
+    {
+      "text": "coming",
+      "start": 167261,
+      "end": 167397,
+      "confidence": 0.98568,
+      "speaker": null
+    },
+    {
+      "text": "in",
+      "start": 167421,
+      "end": 167509,
+      "confidence": 0.95496,
+      "speaker": null
+    },
+    {
+      "text": "and",
+      "start": 167517,
+      "end": 167613,
+      "confidence": 0.52903,
+      "speaker": null
+    },
+    {
+      "text": "take",
+      "start": 167629,
+      "end": 167733,
+      "confidence": 0.79854,
+      "speaker": null
+    },
+    {
+      "text": "a",
+      "start": 167749,
+      "end": 167829,
+      "confidence": 0.96802,
+      "speaker": null
+    },
+    {
+      "text": "look",
+      "start": 167837,
+      "end": 167933,
+      "confidence": 0.99582,
+      "speaker": null
+    },
+    {
+      "text": "at",
+      "start": 167949,
+      "end": 168029,
+      "confidence": 0.98408,
+      "speaker": null
+    },
+    {
+      "text": "it",
+      "start": 168037,
+      "end": 168133,
+      "confidence": 0.94953,
+      "speaker": null
+    },
+    {
+      "text": "tonight?",
+      "start": 168149,
+      "end": 168785,
+      "confidence": 0.71861,
+      "speaker": null
+    },
+    {
+      "text": "It",
+      "start": 170605,
+      "end": 170917,
+      "confidence": 0.74132,
+      "speaker": null
+    },
+    {
+      "text": "depends.",
+      "start": 170941,
+      "end": 171549,
+      "confidence": 0.97666,
+      "speaker": null
+    },
+    {
+      "text": "You",
+      "start": 171677,
+      "end": 171893,
+      "confidence": 0.99262,
+      "speaker": null
+    },
+    {
+      "text": "can",
+      "start": 171909,
+      "end": 172013,
+      "confidence": 0.91732,
+      "speaker": null
+    },
+    {
+      "text": "send",
+      "start": 172029,
+      "end": 172133,
+      "confidence": 0.92659,
+      "speaker": null
+    },
+    {
+      "text": "me",
+      "start": 172149,
+      "end": 172253,
+      "confidence": 0.99564,
+      "speaker": null
+    },
+    {
+      "text": "some",
+      "start": 172269,
+      "end": 172421,
+      "confidence": 0.98692,
+      "speaker": null
+    },
+    {
+      "text": "pictures",
+      "start": 172453,
+      "end": 172725,
+      "confidence": 0.99369,
+      "speaker": null
+    },
+    {
+      "text": "of",
+      "start": 172765,
+      "end": 172893,
+      "confidence": 0.99759,
+      "speaker": null
+    },
+    {
+      "text": "it.",
+      "start": 172909,
+      "end": 173465,
+      "confidence": 0.99775,
+      "speaker": null
+    },
+    {
+      "text": "Okay.",
+      "start": 175325,
+      "end": 176021,
+      "confidence": 0.5784,
+      "speaker": null
+    },
+    {
+      "text": "And",
+      "start": 176133,
+      "end": 176333,
+      "confidence": 0.76804,
+      "speaker": null
+    },
+    {
+      "text": "that's",
+      "start": 176349,
+      "end": 176533,
+      "confidence": 0.72892,
+      "speaker": null
+    },
+    {
+      "text": "your",
+      "start": 176549,
+      "end": 176677,
+      "confidence": 0.99342,
+      "speaker": null
+    },
+    {
+      "text": "cell",
+      "start": 176701,
+      "end": 176933,
+      "confidence": 0.95576,
+      "speaker": null
+    },
+    {
+      "text": "phone",
+      "start": 176949,
+      "end": 177101,
+      "confidence": 0.80886,
+      "speaker": null
+    },
+    {
+      "text": "you",
+      "start": 177133,
+      "end": 177253,
+      "confidence": 0.99729,
+      "speaker": null
+    },
+    {
+      "text": "just",
+      "start": 177269,
+      "end": 177397,
+      "confidence": 0.96475,
+      "speaker": null
+    },
+    {
+      "text": "gave",
+      "start": 177421,
+      "end": 177533,
+      "confidence": 0.99478,
+      "speaker": null
+    },
+    {
+      "text": "me?",
+      "start": 177549,
+      "end": 178105,
+      "confidence": 0.99842,
+      "speaker": null
+    },
+    {
+      "text": "Yes.",
+      "start": 178965,
+      "end": 179781,
+      "confidence": 0.41483,
+      "speaker": null
+    },
+    {
+      "text": "Okay,",
+      "start": 179973,
+      "end": 180785,
+      "confidence": 0.67166,
+      "speaker": null
+    },
+    {
+      "text": "let",
+      "start": 181085,
+      "end": 181349,
+      "confidence": 0.99043,
+      "speaker": null
+    },
+    {
+      "text": "me",
+      "start": 181357,
+      "end": 181453,
+      "confidence": 0.9925,
+      "speaker": null
+    },
+    {
+      "text": "see",
+      "start": 181469,
+      "end": 181549,
+      "confidence": 0.99712,
+      "speaker": null
+    },
+    {
+      "text": "what",
+      "start": 181557,
+      "end": 181629,
+      "confidence": 0.99546,
+      "speaker": null
+    },
+    {
+      "text": "I",
+      "start": 181637,
+      "end": 181733,
+      "confidence": 0.99632,
+      "speaker": null
+    },
+    {
+      "text": "can",
+      "start": 181749,
+      "end": 181853,
+      "confidence": 0.97898,
+      "speaker": null
+    },
+    {
+      "text": "do",
+      "start": 181869,
+      "end": 181973,
+      "confidence": 0.99032,
+      "speaker": null
+    },
+    {
+      "text": "here.",
+      "start": 181989,
+      "end": 182213,
+      "confidence": 0.98833,
+      "speaker": null
+    },
+    {
+      "text": "See",
+      "start": 182269,
+      "end": 182389,
+      "confidence": 0.98442,
+      "speaker": null
+    },
+    {
+      "text": "if",
+      "start": 182397,
+      "end": 182493,
+      "confidence": 0.99415,
+      "speaker": null
+    },
+    {
+      "text": "it's",
+      "start": 182509,
+      "end": 182653,
+      "confidence": 0.53136,
+      "speaker": null
+    },
+    {
+      "text": "still",
+      "start": 182669,
+      "end": 182893,
+      "confidence": 0.98455,
+      "speaker": null
+    },
+    {
+      "text": "available.",
+      "start": 182949,
+      "end": 183545,
+      "confidence": 0.99854,
+      "speaker": null
+    },
+    {
+      "text": "Okay,",
+      "start": 185005,
+      "end": 185445,
+      "confidence": 0.78082,
+      "speaker": null
+    },
+    {
+      "text": "thanks.",
+      "start": 185485,
+      "end": 185805,
+      "confidence": 0.95131,
+      "speaker": null
+    },
+    {
+      "text": "Okaye.",
+      "start": 185885,
+      "end": 186445,
+      "confidence": 0.33619,
+      "speaker": null
+    }
+  ],
+  "redacted_pii_policies": [
+    "account_number",
+    "banking_information",
+    "blood_type",
+    "credit_card_number",
+    "credit_card_expiration",
+    "credit_card_cvv",
+    "date",
+    "date_interval",
+    "date_of_birth",
+    "drivers_license",
+    "drug",
+    "duration",
+    "email_address",
+    "event",
+    "filename",
+    "gender_sexuality",
+    "healthcare_number",
+    "injury",
+    "ip_address",
+    "language",
+    "location",
+    "marital_status",
+    "medical_condition",
+    "medical_process",
+    "money_amount",
+    "nationality",
+    "number_sequence",
+    "occupation",
+    "organization",
+    "passport_number",
+    "password",
+    "person_age",
+    "person_name",
+    "phone_number",
+    "physical_attribute",
+    "political_affiliation",
+    "religion",
+    "statistics",
+    "time",
+    "url",
+    "us_social_security_number",
+    "username",
+    "vehicle_id",
+    "zodiac_sign"
+  ]
+}
