@@ -1,0 +1,21 @@
+node_id,node_type,label
+issue::vehicle-purchase :: availability-check,issue,vehicle-purchase :: availability-check
+resolution::unknown,resolution,unknown
+action::check on availability and some options,action,check on availability and some options
+outcome::unknown,action_outcome,unknown
+action::transfer call,action,transfer call
+outcome::successful,action_outcome,successful
+action::take a look at inventory,action,take a look at inventory
+action::check eta on delivery,action,check eta on delivery
+action::provide price information,action,provide price information
+issue::vehicle-lease :: lease-terms,issue,vehicle-lease :: lease-terms
+action::check for available vehicles,action,check for available vehicles
+action::transfer call to another agent,action,transfer call to another agent
+issue::vehicle-information :: vehicle-specifications,issue,vehicle-information :: vehicle-specifications
+resolution::resolved,resolution,resolved
+action::reach out to my supervisor for you so we can go over some more warranty information,action,reach out to my supervisor for you so we can go over some more warranty information
+issue::account-access :: account-update,issue,account-access :: account-update
+action::password reset,action,password reset
+issue::payment-billing :: payment-failed,issue,payment-billing :: payment-failed
+action::research,action,research
+issue::vehicle-purchase :: purchase-process,issue,vehicle-purchase :: purchase-process

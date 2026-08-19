@@ -1,0 +1,694 @@
+issue_label,action_label,action_outcome,resolution_status,observed_paths,calls,support_eligible
+vehicle-purchase :: availability-check,transfer,successful,unknown,19,19,True
+vehicle-purchase :: purchase-process,transfer,successful,unknown,16,15,True
+vehicle-purchase :: availability-check,transfer,unknown,unknown,13,13,True
+vehicle-purchase :: purchase-process,transfer,successful,resolved,12,12,True
+vehicle-purchase :: purchase-process,transfer,unknown,unknown,11,11,True
+vehicle-purchase :: availability-check,hold,unknown,unknown,9,9,True
+vehicle-inventory :: vehicle-location,transfer,successful,unknown,6,6,True
+vehicle-purchase :: availability-check,check_availability,unknown,unknown,6,6,True
+vehicle-purchase :: availability-check,check availability of vehicle,unknown,unknown,5,5,True
+service-booking :: book-service,book-service,successful,resolved,4,4,True
+vehicle-inventory :: vehicle-location,call-back,unknown,unknown,4,4,True
+vehicle-inventory :: vehicle-location,hold,unknown,unknown,4,4,True
+vehicle-inventory :: vehicle-location,transfer,unknown,unknown,4,4,True
+vehicle-lease :: lease-terms,transfer,unknown,unknown,4,4,True
+vehicle-purchase :: availability-check,check availability,unknown,unknown,4,4,True
+vehicle-purchase :: purchase-process,check_availability,unknown,unknown,4,4,True
+vehicle-purchase :: purchase-process,credit application,unknown,unknown,4,4,True
+service-booking :: book-service,reschedule-service,successful,resolved,4,3,True
+account-access,transfer,unknown,unknown,3,3,True
+vehicle-inventory :: vehicle-location,call back,unknown,unknown,3,3,True
+vehicle-inventory :: vehicle-location,check availability,unknown,unknown,3,3,True
+vehicle-inventory :: vehicle-location,check inventory,unknown,unknown,3,3,True
+vehicle-inventory :: vehicle-location,check_availability,unknown,unknown,3,3,True
+vehicle-lease :: lease-terms,quote,unknown,unknown,3,3,True
+vehicle-purchase :: availability-check,call back,unknown,unknown,3,3,True
+vehicle-purchase :: availability-check,call-back,unknown,unknown,3,3,True
+vehicle-purchase :: availability-check,check availability,successful,unknown,3,3,True
+vehicle-purchase :: availability-check,check inventory,unknown,unknown,3,3,True
+vehicle-purchase :: availability-check,hold,successful,unknown,3,3,True
+vehicle-purchase :: availability-check,hold,unknown,resolved,3,3,True
+vehicle-purchase :: availability-check,send credit application,successful,unknown,3,3,True
+vehicle-purchase :: availability-check,transfer,successful,resolved,3,3,True
+vehicle-purchase :: purchase-process,check availability,unknown,unknown,3,3,True
+vehicle-purchase :: purchase-process,check availability of vehicle,unknown,unknown,3,3,True
+vehicle-purchase :: purchase-process,escalate,unknown,unknown,3,3,True
+vehicle-purchase :: purchase-process,hold,unknown,unknown,3,3,True
+vehicle-purchase :: purchase-process,provide vehicle information,successful,unknown,3,3,True
+vehicle-purchase :: purchase-process,quote price,unknown,unknown,3,3,True
+vehicle-information :: vehicle-specifications,transfer,unknown,unknown,2,2,False
+vehicle-inventory :: vehicle-location,check availability,successful,unknown,2,2,False
+vehicle-inventory :: vehicle-location,part number and po,successful,resolved,2,2,False
+vehicle-inventory :: vehicle-location,transfer call,unknown,unknown,2,2,False
+vehicle-lease :: lease-terms,lease-pricing,unknown,unknown,2,2,False
+vehicle-lease :: lease-terms,transfer,successful,unknown,2,2,False
+vehicle-purchase,transfer,unknown,unknown,2,2,False
+vehicle-purchase :: availability-check,callback,unknown,unknown,2,2,False
+vehicle-purchase :: availability-check,order,unknown,unknown,2,2,False
+vehicle-purchase :: availability-check,provide pricing information,successful,unknown,2,2,False
+vehicle-purchase :: availability-check,provide vehicle information,successful,resolved,2,2,False
+vehicle-purchase :: availability-check,schedule appointment,unknown,unknown,2,2,False
+vehicle-purchase :: availability-check,send email,unknown,unknown,2,2,False
+vehicle-purchase :: availability-check,text information to customer,successful,unknown,2,2,False
+vehicle-purchase :: availability-check,transfer call,successful,unknown,2,2,False
+vehicle-purchase :: purchase-process,book-service,successful,resolved,2,2,False
+vehicle-purchase :: purchase-process,book-service,unknown,unknown,2,2,False
+vehicle-purchase :: purchase-process,call,unknown,unknown,2,2,False
+vehicle-purchase :: purchase-process,callback,unknown,unknown,2,2,False
+vehicle-purchase :: purchase-process,check availability,successful,unknown,2,2,False
+vehicle-purchase :: purchase-process,email you a copy of the window sticker,successful,unknown,2,2,False
+vehicle-purchase :: purchase-process,look at the vehicle,unknown,unknown,2,2,False
+vehicle-purchase :: purchase-process,offer,unknown,unknown,2,2,False
+vehicle-purchase :: purchase-process,pull up the vehicle that they have on your file,successful,unknown,2,2,False
+vehicle-purchase :: purchase-process,quote,unknown,unknown,2,2,False
+vehicle-purchase :: purchase-process,quote price,successful,unknown,2,2,False
+vehicle-purchase :: purchase-process,research,unknown,unknown,2,2,False
+vehicle-purchase :: purchase-process,schedule appointment,successful,resolved,2,2,False
+vehicle-purchase :: purchase-process,schedule appointment,unknown,unknown,2,2,False
+vehicle-purchase :: purchase-process,send confirmation,successful,resolved,2,2,False
+vehicle-purchase :: purchase-process,send pictures,unknown,unknown,2,2,False
+vehicle-purchase :: purchase-process,take order,successful,resolved,2,2,False
+vehicle-purchase :: purchase-process,text,successful,unknown,2,2,False
+vehicle-purchase :: availability-check,pricing-details,unknown,unknown,2,1,False
+account-access,check inventory online,unknown,resolved,1,1,False
+account-access,email account information,successful,resolved,1,1,False
+account-access,escalate,unknown,unknown,1,1,False
+account-access :: account-update,password reset,successful,resolved,1,1,False
+complaint-escalation :: agent-complaint,escalate,unknown,unknown,1,1,False
+complaint-escalation :: agent-complaint,transfer,unknown,unknown,1,1,False
+lost-items,transfer,successful,resolved,1,1,False
+lost-items :: item-lost,escalate,unknown,resolved,1,1,False
+lost-items :: item-lost,transfer,successful,resolved,1,1,False
+payment-billing :: payment-failed,payment arrangement,successful,resolved,1,1,False
+payment-billing :: payment-failed,payment processing,unknown,resolved,1,1,False
+payment-billing :: payment-failed,research,unknown,unknown,1,1,False
+product-support,find information,unknown,unknown,1,1,False
+product-support,hold,unknown,unknown,1,1,False
+product-support,provide roadside assistance number,successful,unknown,1,1,False
+product-support,transfer,unknown,unknown,1,1,False
+service-booking,schedule service appointment,unknown,unknown,1,1,False
+service-booking :: book-service,book-service,unknown,unknown,1,1,False
+service-booking :: book-service,cancel service booking,successful,resolved,1,1,False
+service-booking :: book-service,check email confirmation,unknown,resolved,1,1,False
+service-booking :: book-service,confirm appointment,successful,resolved,1,1,False
+service-booking :: book-service,parts-ordering,unknown,unknown,1,1,False
+service-booking :: book-service,reschedule-service,unknown,resolved,1,1,False
+service-booking :: book-service,schedule a service appointment,successful,unknown,1,1,False
+service-booking :: book-service,service-booking,unsuccessful,unknown,1,1,False
+service-booking :: book-service,share-reason,unknown,resolved,1,1,False
+service-booking :: book-service,transfer,successful,resolved,1,1,False
+service-booking :: reschedule-service,reschedule-service,successful,resolved,1,1,False
+service-issue,escalate,unknown,unknown,1,1,False
+service-issue,reschedule-service,unknown,unknown,1,1,False
+service-issue,transfer,successful,unknown,1,1,False
+service-issue :: service-delay,transfer,unknown,unknown,1,1,False
+service-issue :: service-quality,reschedule-service,successful,resolved,1,1,False
+service-issue :: service-quality,reschedule-service,successful,unknown,1,1,False
+service-issue :: service-quality,schedule inspection,unknown,resolved,1,1,False
+service-issue :: service-quality,schedule-appointment,unknown,unknown,1,1,False
+service-issue :: service-quality,schedule-new-appointment,unknown,unknown,1,1,False
+service-issue :: service-quality,top off oil,successful,resolved,1,1,False
+service-issue :: service-quality,transfer,unknown,unknown,1,1,False
+vehicle-information,provide phone number,successful,resolved,1,1,False
+vehicle-information,read out phone number,unknown,resolved,1,1,False
+vehicle-information,text the customer with a pickup option,successful,unknown,1,1,False
+vehicle-information,transfer,successful,unknown,1,1,False
+vehicle-information :: vehicle-specifications,arrange a pre-purchase inspection,unknown,unknown,1,1,False
+vehicle-information :: vehicle-specifications,call [organization],unknown,unknown,1,1,False
+vehicle-information :: vehicle-specifications,callback,successful,unknown,1,1,False
+vehicle-information :: vehicle-specifications,change-battery,unknown,resolved,1,1,False
+vehicle-information :: vehicle-specifications,check inventory,successful,unknown,1,1,False
+vehicle-information :: vehicle-specifications,check on a couple of other things for me,successful,unknown,1,1,False
+vehicle-information :: vehicle-specifications,check on the availability of that vehicle,unknown,unknown,1,1,False
+vehicle-information :: vehicle-specifications,check on the belts and other maintenance,successful,unknown,1,1,False
+vehicle-information :: vehicle-specifications,check the window sticker,unknown,unknown,1,1,False
+vehicle-information :: vehicle-specifications,check vehicle,unknown,unknown,1,1,False
+vehicle-information :: vehicle-specifications,check vehicle specifications,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,diagnose the issue with the ac compressor,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,diagnosis,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,diagnosis,unknown,unknown,1,1,False
+vehicle-information :: vehicle-specifications,drop vehicle off today,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,email carfax,unknown,resolved,1,1,False
+vehicle-information :: vehicle-specifications,email carfax report,unknown,resolved,1,1,False
+vehicle-information :: vehicle-specifications,email quote options,unknown,resolved,1,1,False
+vehicle-information :: vehicle-specifications,escalate,unknown,resolved,1,1,False
+vehicle-information :: vehicle-specifications,escalate,unknown,unknown,1,1,False
+vehicle-information :: vehicle-specifications,estimate recalibration duration,unknown,resolved,1,1,False
+vehicle-information :: vehicle-specifications,explain warranty details,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,get a price estimate on parts and labor,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,inform,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,look up my account,unknown,unknown,1,1,False
+vehicle-information :: vehicle-specifications,lookup inventory,unknown,unknown,1,1,False
+vehicle-information :: vehicle-specifications,make an appointment,unknown,resolved,1,1,False
+vehicle-information :: vehicle-specifications,order,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,order parts for repair,unknown,resolved,1,1,False
+vehicle-information :: vehicle-specifications,perform upgrade,unknown,resolved,1,1,False
+vehicle-information :: vehicle-specifications,provide carfax,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,provide information,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,provide information on four season campers,unknown,unknown,1,1,False
+vehicle-information :: vehicle-specifications,provide price information,successful,unknown,1,1,False
+vehicle-information :: vehicle-specifications,provide recalibration information,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,provide vehicle options,unknown,unknown,1,1,False
+vehicle-information :: vehicle-specifications,provide_diagnostic_info,successful,unknown,1,1,False
+vehicle-information :: vehicle-specifications,pull up the vehicle information,successful,unknown,1,1,False
+vehicle-information :: vehicle-specifications,pull up the window sticker,successful,unknown,1,1,False
+vehicle-information :: vehicle-specifications,quote options for warranty coverage,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,quote_diagnostic_charge,successful,unknown,1,1,False
+vehicle-information :: vehicle-specifications,reach out to my supervisor for you so we can go over some more warranty information,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,repair,unknown,resolved,1,1,False
+vehicle-information :: vehicle-specifications,repair,unknown,unknown,1,1,False
+vehicle-information :: vehicle-specifications,reschedule service,unknown,resolved,1,1,False
+vehicle-information :: vehicle-specifications,research sound system,unknown,unknown,1,1,False
+vehicle-information :: vehicle-specifications,save information and store in the system,successful,unknown,1,1,False
+vehicle-information :: vehicle-specifications,schedule appointment,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,schedule appointment,successful,unknown,1,1,False
+vehicle-information :: vehicle-specifications,schedule appointment,unsuccessful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,schedule service,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,schedule service plan appointment,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,search for the gvwr rating,unknown,unknown,1,1,False
+vehicle-information :: vehicle-specifications,send carfax report,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,send information,successful,unknown,1,1,False
+vehicle-information :: vehicle-specifications,send link to dealership website,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,send pictures of the part,unknown,unknown,1,1,False
+vehicle-information :: vehicle-specifications,take pictures of car,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,test drive,unknown,unknown,1,1,False
+vehicle-information :: vehicle-specifications,text a phone number,successful,unknown,1,1,False
+vehicle-information :: vehicle-specifications,transfer,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,transfer,successful,unknown,1,1,False
+vehicle-information :: vehicle-specifications,transfer,unsuccessful,unknown,1,1,False
+vehicle-information :: vehicle-specifications,transfer or escalate,unknown,unknown,1,1,False
+vehicle-information :: vehicle-specifications,transfer to service department,unknown,resolved,1,1,False
+vehicle-information :: vehicle-specifications,try to find someone else that might know a little bit more about this ramsey vehicle,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,book-service,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,check allocation,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,check availability of part,successful,resolved,1,1,False
+vehicle-inventory :: vehicle-location,check for alternative vehicles,successful,resolved,1,1,False
+vehicle-inventory :: vehicle-location,check for vehicle availability,successful,resolved,1,1,False
+vehicle-inventory :: vehicle-location,check price,successful,unknown,1,1,False
+vehicle-inventory :: vehicle-location,check stock,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,check stock number,successful,resolved,1,1,False
+vehicle-inventory :: vehicle-location,check vehicle availability,successful,unknown,1,1,False
+vehicle-inventory :: vehicle-location,check-inventory,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,confirm_availability,unsuccessful,unknown,1,1,False
+vehicle-inventory :: vehicle-location,coordinate with my [occupation] and give you a call back,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,drop off vehicle,successful,resolved,1,1,False
+vehicle-inventory :: vehicle-location,email,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,escalate,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,get a little good list compiled up and send pictures,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,get the highlander brought over,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,get vin from insurance app,unsuccessful,unknown,1,1,False
+vehicle-inventory :: vehicle-location,inquire on the availability of this vehicle,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,list_vehicle,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,notify customer of availability,successful,unknown,1,1,False
+vehicle-inventory :: vehicle-location,offer alternative vehicle,successful,unknown,1,1,False
+vehicle-inventory :: vehicle-location,offer to sell separate parts,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,offer_alternative,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,provide directions,successful,resolved,1,1,False
+vehicle-inventory :: vehicle-location,provide information,unknown,resolved,1,1,False
+vehicle-inventory :: vehicle-location,provide information about part availability,successful,unknown,1,1,False
+vehicle-inventory :: vehicle-location,provide information about the trailer's specifications,successful,resolved,1,1,False
+vehicle-inventory :: vehicle-location,provide price information,successful,resolved,1,1,False
+vehicle-inventory :: vehicle-location,provide pricing information,successful,unknown,1,1,False
+vehicle-inventory :: vehicle-location,provide receipt,successful,resolved,1,1,False
+vehicle-inventory :: vehicle-location,provide vehicle information,successful,unknown,1,1,False
+vehicle-inventory :: vehicle-location,provide-vehicle-information,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,provide_stock_number,successful,unknown,1,1,False
+vehicle-inventory :: vehicle-location,reschedule appointment,unknown,resolved,1,1,False
+vehicle-inventory :: vehicle-location,reserve vehicle,successful,unknown,1,1,False
+vehicle-inventory :: vehicle-location,run a walk-around inspection,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,run vin number check,successful,resolved,1,1,False
+vehicle-inventory :: vehicle-location,schedule an appointment,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,schedule appointment,successful,resolved,1,1,False
+vehicle-inventory :: vehicle-location,schedule oil change,successful,resolved,1,1,False
+vehicle-inventory :: vehicle-location,schedule service appointment,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,schedule test drive,unsuccessful,unknown,1,1,False
+vehicle-inventory :: vehicle-location,search for similar vehicle,successful,unknown,1,1,False
+vehicle-inventory :: vehicle-location,send a text message,successful,unknown,1,1,False
+vehicle-inventory :: vehicle-location,send bill sheet,successful,unknown,1,1,False
+vehicle-inventory :: vehicle-location,send information on the vehicle,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,send picture,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,send pictures,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,send text with directions,successful,resolved,1,1,False
+vehicle-inventory :: vehicle-location,send video of the vehicle,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,set up an appointment,successful,resolved,1,1,False
+vehicle-inventory :: vehicle-location,take pictures,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,tow the vehicle to a service location,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,transfer,successful,resolved,1,1,False
+vehicle-inventory :: vehicle-location,transfer_call,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,verify stock,unknown,unknown,1,1,False
+vehicle-inventory :: vehicle-location,verify vehicle details,unknown,resolved,1,1,False
+vehicle-lease :: lease-terms,attempt to resolve issue,unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,call over to my [occupation],successful,unknown,1,1,False
+vehicle-lease :: lease-terms,check availability,unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,check for available vehicles,unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,check information regarding your deal,unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,contact you soon,unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,customized lease proposal,unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,email,successful,unknown,1,1,False
+vehicle-lease :: lease-terms,escalate,unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,find out what the difference is,unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,look at inventory,unknown,resolved,1,1,False
+vehicle-lease :: lease-terms,propose alternative deal,unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,provide_numbers,unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,quote vehicle lease price,unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,"review all the information, check what we have in store and everything",unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,run the numbers,unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,schedule an appointment,unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,schedule return appointment,successful,resolved,1,1,False
+vehicle-lease :: lease-terms,schedule_service,successful,resolved,1,1,False
+vehicle-lease :: lease-terms,send link to vehicle,unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,set up profile,successful,unknown,1,1,False
+vehicle-lease :: lease-terms,swap the plate,successful,resolved,1,1,False
+vehicle-lease :: lease-terms,test_drive,unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,text me back a picture of the vin and the odometer,successful,unknown,1,1,False
+vehicle-lease :: lease-terms,transfer call to another agent,successful,unknown,1,1,False
+vehicle-lease :: lease-terms,transfer to another agent,unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,work up lease for customer,unknown,unknown,1,1,False
+vehicle-purchase,check system,unknown,resolved,1,1,False
+vehicle-purchase,customer-number-provided,successful,unresolved,1,1,False
+vehicle-purchase,escalate,unknown,resolved,1,1,False
+vehicle-purchase,hold,unknown,unknown,1,1,False
+vehicle-purchase,pickup-vehicle-for-testing,successful,resolved,1,1,False
+vehicle-purchase,price-clarification,unsuccessful,unresolved,1,1,False
+vehicle-purchase,provide_phone_number,successful,resolved,1,1,False
+vehicle-purchase,provide_phone_number,successful,unknown,1,1,False
+vehicle-purchase,pull up account,successful,resolved,1,1,False
+vehicle-purchase,send document,successful,resolved,1,1,False
+vehicle-purchase,send email with release of liability,successful,resolved,1,1,False
+vehicle-purchase,transfer,successful,resolved,1,1,False
+vehicle-purchase,transfer,successful,unknown,1,1,False
+vehicle-purchase,transfer call to another agent,successful,resolved,1,1,False
+vehicle-purchase :: availability-check,allocate vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,ask_about_sales_promos,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,ask_for_pricing_details,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,availability-check,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,availability-check,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,blind appraisal,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,book-service,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,call,successful,resolved,1,1,False
+vehicle-purchase :: availability-check,call,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,call back,unknown,resolved,1,1,False
+vehicle-purchase :: availability-check,call back to discuss further,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,call back with information,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,call my husband also,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,call when vehicle arrives,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,call_customer,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,check availability,successful,resolved,1,1,False
+vehicle-purchase :: availability-check,check availability of l models,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,check availability of specific truck,successful,resolved,1,1,False
+vehicle-purchase :: availability-check,check availability on the lot,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,check credit information,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,check eta on delivery,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,check file and information with boss,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,check for discounts or rebates,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,check in the morning for you to see what the probability is,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,check inventory and try to find the vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,check on a vehicle's availability and price,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,check on availability and some options,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,check on storage and tickets,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,check order status,successful,resolved,1,1,False
+vehicle-purchase :: availability-check,check the lot to see whether that vehicle is still here,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,check with a [occupation],unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,check_availability,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,check_availability,unsuccessful,unknown,1,1,False
+vehicle-purchase :: availability-check,check_financing_options,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,compare_prices,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,confirm vehicle price,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,confirm_availability,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,customer expresses concerns about high interest rates,unsuccessful,unresolved,1,1,False
+vehicle-purchase :: availability-check,customer inquires about vehicle availability,unsuccessful,unresolved,1,1,False
+vehicle-purchase :: availability-check,dig for msrp and shoot email with it,successful,resolved,1,1,False
+vehicle-purchase :: availability-check,discuss pricing,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,email,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,email,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,email information,unknown,resolved,1,1,False
+vehicle-purchase :: availability-check,email information,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,email information to customer,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,email msrp,successful,resolved,1,1,False
+vehicle-purchase :: availability-check,email pricing and deposit link,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,email tracking information,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,email vin and miles,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,escalate,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,follow up with customer,unknown,resolved,1,1,False
+vehicle-purchase :: availability-check,give a call back,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,hold on one second,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,hold vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,locate vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,look at a car in stock,successful,resolved,1,1,False
+vehicle-purchase :: availability-check,look at the condition and everything,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,look up specials,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,lookup vehicle availability,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,make a deal,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,make a profile for you,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,negotiate numbers,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,negotiate_price,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,offer alternative options,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,offer alternative trucks,unknown,resolved,1,1,False
+vehicle-purchase :: availability-check,offer alternative vehicles,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,offer financing options,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,offer price,unsuccessful,unknown,1,1,False
+vehicle-purchase :: availability-check,offer test drive,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,offer to get customer a deal,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,offer to modify vehicle for customer,unknown,resolved,1,1,False
+vehicle-purchase :: availability-check,offer used vehicle,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,offer vehicle for sale,unsuccessful,unknown,1,1,False
+vehicle-purchase :: availability-check,offer_alternative,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,offer_alternative_model,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,offer_deal,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,order vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,place on hold,successful,resolved,1,1,False
+vehicle-purchase :: availability-check,place order,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,pre-order,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,pre-qualification,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,propose_price_reduction,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,provide contact information,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,provide finance lien holder information,successful,resolved,1,1,False
+vehicle-purchase :: availability-check,provide information,successful,resolved,1,1,False
+vehicle-purchase :: availability-check,provide monthly payment,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,provide price information,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,provide price information,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,provide price range,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,provide pricing information,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,provide total price,unsuccessful,unknown,1,1,False
+vehicle-purchase :: availability-check,provide tracking link,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,provide trade-in information,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,provide vehicle information,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,provide vehicle information,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,provide-stock-number,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,provide-stock-number,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,provide_application_process_link,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,provide_inventory,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,provide_phone_number,unknown,resolved,1,1,False
+vehicle-purchase :: availability-check,provide_price_info,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,provide_pricing,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,"pull the keys and put your hands on that truck, make sure it's there",unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,pull up account,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,pull up inventory to let you know,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,pull up vehicle information,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,pull vehicle up,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,put a hitch on the car,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,put customer on hold,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,put you in the system and i will email you a out the door cost for that [organization] navigator,successful,resolved,1,1,False
+vehicle-purchase :: availability-check,quote price,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,quote-options,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,reserve,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,reserve car,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,reserve vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,review application,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,run out to get price of black vehicle,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,run stock number in key system,unknown,resolved,1,1,False
+vehicle-purchase :: availability-check,run to the vehicle and take pictures,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,schedule an appointment,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,schedule appointment,successful,resolved,1,1,False
+vehicle-purchase :: availability-check,schedule something probably later this week coming up,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,schedule test drive,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,schedule_visit,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,search for a car with under 30 miles,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,send build sheet to customer,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,send confirmation text message,unknown,resolved,1,1,False
+vehicle-purchase :: availability-check,send credit app,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,send credit application,successful,resolved,1,1,False
+vehicle-purchase :: availability-check,send email with credit application,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,send email with link to vehicles,successful,resolved,1,1,False
+vehicle-purchase :: availability-check,send email with pricing information and brochure,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,send email with vehicle details,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,send emails with contract and pin,unknown,resolved,1,1,False
+vehicle-purchase :: availability-check,send link,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,send link to truck,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,send pictures,successful,resolved,1,1,False
+vehicle-purchase :: availability-check,send pictures of inside and outside and vin number along with mileage,unknown,resolved,1,1,False
+vehicle-purchase :: availability-check,send pictures of the vehicle,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,send pictures of the vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,send pictures of truck underside,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,send text with tracking link,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,send trade questionnaire,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,send videos and pictures,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,send_pictures,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,sent pictures of available vehicles,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,set up a vip appointment,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,set up an appointment,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,show vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,sight unseen appraisal,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,start paperwork,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,structure the contract,successful,resolved,1,1,False
+vehicle-purchase :: availability-check,submit order,successful,resolved,1,1,False
+vehicle-purchase :: availability-check,submit order,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,swap vehicles,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,take a look at inventory,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,take down phone number,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,take information and put in system,successful,resolved,1,1,False
+vehicle-purchase :: availability-check,take pictures and video of the vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,take-down-information,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,take-video,successful,resolved,1,1,False
+vehicle-purchase :: availability-check,take_pictures,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,test drive,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,text,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,text customer with inventory information,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,text me the vin number and the mileage on your 2018amg mercedes,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,trade in car,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,trade-in,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,trade-in evaluation,unknown,resolved,1,1,False
+vehicle-purchase :: availability-check,transfer customer to sales representative,successful,resolved,1,1,False
+vehicle-purchase :: availability-check,transfer information,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,transfer the call,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,transfer_call,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,update account,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,value trade,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,vehicle-inventory,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,vehicle-purchase,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,verify-availability,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,view_vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,add rebate to deal,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,add to deposit list,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,allocate vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,appointment scheduling,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,appraise trade-in vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,attempted to coordinate with the seller of the desired vehicle,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,attempted to find a vehicle with the desired specifications,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,authorize credit card,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,break down pricing sheets and give a quote,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,calculate taxes and shipping,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,calculate the rof,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,calculate trade-in value,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,call back,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,call back with more information,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,call-back,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,cancel service contract,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,check availability of a camper,unsuccessful,unknown,1,1,False
+vehicle-purchase :: purchase-process,check availability of a specific vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,check availability of highlander hybrid,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,check availability of vehicle,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,check availability of vehicle,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,check availability of vehicle on lot,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,check inventory,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,check on availability,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,check on vehicle availability,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,check price and availability,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,check price of a specific vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,check-inventory,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,check_availability,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,compare prices,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,deliver the car and bring back his trade,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,deliver the vehicle,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,discuss pricing,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,discuss-pricing,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,discuss-trade-in,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,drive car out today,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,email,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,email application link,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,email sales menu,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,escalate,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,facilitate financing,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,fill out credit app,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,fill out finance application,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,finance application,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,finance on the [money_amount],successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,find a vehicle in the desired price range,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,gather information,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,get a number on the car,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,get a paper quote,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,get all the credit information over the phone here,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,get credit application,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,get estimate on markup,unsuccessful,unknown,1,1,False
+vehicle-purchase :: purchase-process,get information about vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,get numbers,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,get photo of driver's licenses,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,get with manager,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,get-credit-report,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,give discount,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,hold,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,hold,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,hold,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,hold vehicle for customer,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,in-house financing,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,inquire about financing options,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,inquire about trade-in process,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,inquire_about_price,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,locate car and take pictures,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,locate vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,look into feasibility of trade-in,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,look up the age phone number,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,look up the price of a camper,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,look up your account,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,make an offer,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,negotiate price,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,negotiate price,unsuccessful,unknown,1,1,False
+vehicle-purchase :: purchase-process,offer a deal,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,offer alternative options,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,offer alternative vehicles,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,offer deal,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,offer financing options,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,offer financing options,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,offer financing options,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,offer invoice pricing,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,offer pickup or shipping options,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,offer price reduction,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,offer to buy the car,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,offer to deliver the vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,offer to let customer test drive the car,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,offer to reserve vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,offer trade-in incentive,unsuccessful,unknown,1,1,False
+vehicle-purchase :: purchase-process,offer-vehicle-options,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,offer_trade_in,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,offer_vehicle_selection,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,offer_vehicle_trade-in,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,offered to have the customer come in and take a look at the vehicle,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,order,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,order,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,order that,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,perform service,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,pick up at train station,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,pre-approval,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,price vehicle,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,price vehicles out,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,process payment over phone,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,propose trade-in,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,provide directions to the dealership,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,provide information,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,provide information about available corolla models,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,provide information about purchasing a vehicle,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,provide information about the vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,provide information about the vehicle's condition,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,provide information about the vehicle's features,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,provide information about vehicle prices,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,provide numbers,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,provide price,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,provide price information,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,provide price information,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,provide price information,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,provide price quote,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,provide rebate information,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,provide shipping information,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,provide-links,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,provide_application,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,provide_phone_number,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,provide_price,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,provide_vehicle_info,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,pull trade in value,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,pull up a bill sheet,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,pull up information,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,pull up through [organization] website here,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,pull up vehicle information,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,put on hold,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,put something together on that,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,quote delivery fee,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,quote_price,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,rate lock,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,reach back,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,receive title,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,refund,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,reservation,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,reservation,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,resubmit application,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,rework down payment,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,run a credit check,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,run credit and get approval,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,run some numbers,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,run some numbers over the phone,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,run this by my used [occupation] [occupation],unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,schedule appointment,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,schedule appointment,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,schedule appointment for title transfer,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,schedule for tomorrow or thursday,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,schedule_test_drive,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,schedule_vehicle_appraisal,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,search for vehicles,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,search for x threes and match something similar,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,send application via email,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,send credit application,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,send credit application via email,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,send credit application via email,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,send document to customer,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,send documents,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,send documents via email,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,send email with quote and build sheet,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,send email with total cost of car,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,send information on car by text message or email,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,send information through cell phone,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,send information via email,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,send information via text,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,send link for online application,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,send link to submit credit,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,send link to vehicles,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,send more info,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,send pay stubs and vin,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,send photos and videos of the vehicle,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,send picture of driver license,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,send picture of window sticker,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,send pictures of the car,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,send pictures of the vehicle,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,send pricing,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,send pricing information,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,send registration and pictures,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,send report,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,send return label,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,send spec sheet,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,send spec sheet and provide numbers,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,send specs and payment options,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,send text,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,send video of vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,send vin to vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,send_link,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,sent text message with contact info,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,set appointment,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,set up a [time] appointment for some time around [time] or [time],successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,shipping_quote_verification,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,show options,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,submit finance application,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,take a deposit,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,take a deposit on the vehicle,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,take a deposit over the phone until it comes in,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,take a look at the truck,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,take credit card info over the phone,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,take information and give it to my [occupation] so we can go ahead and run the credit for her,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,take picture and send vin number,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,take pictures of the vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,take the keys out of the key machine and get everything correct so that way the vehicle is available and ready for you tomorrow at [time],successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,take videos and pictures,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,take-order,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,take_down_card_information,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,take_picture,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,test drive,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,text application,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,text customer with credit application link,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,text customer with pictures and payoff information,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,text customer's email,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,text message,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,text screenshot to customer,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,texting,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,texting customer with information,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,texting customer with vehicle information,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,trade,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,trade-in,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,transfer,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,transfer call,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,transfer call to fleet manager,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,transfer or escalate the call,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,transfer the call,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,transfer to mr. [person_name],successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,transfer warranty,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,update customer information,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,verify allocation of vehicle,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,video the car,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,wire transfer,successful,unknown,1,1,False

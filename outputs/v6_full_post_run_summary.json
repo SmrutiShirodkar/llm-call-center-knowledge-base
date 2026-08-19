@@ -1,0 +1,35 @@
+{
+  "run": {
+    "input_calls": 600,
+    "success_calls": 579,
+    "failed_calls": 21,
+    "success_rate_pct": 96.5,
+    "validation_passed_calls": 579
+  },
+  "failure_analysis": {
+    "all_failure_type": "OutputParserException",
+    "all_failure_category": "invalid_primary_sub_issue_pair",
+    "count": 21
+  },
+  "resolution_calls": {
+    "unknown": 432,
+    "resolved": 143,
+    "unresolved": 4
+  },
+  "uncertainty_calls": {
+    "medium": 432,
+    "low": 147
+  },
+  "leaf_verification": {
+    "verified": 541,
+    "abstained": 36,
+    "not_applicable": 2
+  },
+  "graph": {
+    "exact_support_eligible_transitions": 38,
+    "all_exact_transitions": 693,
+    "path_observations": 942,
+    "observed_action_events": 882
+  },
+  "interpretation": "Outcome-to-resolution links are within-call co-observations, not causal effects."
+}

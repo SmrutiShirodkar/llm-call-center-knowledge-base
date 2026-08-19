@@ -1,0 +1,373 @@
+[
+  {
+    "file_id": "1d3b35ced5d6416b81c90cfc5177260f_transcript",
+    "pilot_position": 1,
+    "transcript_words": 818,
+    "pilot_prior_primary_issue": "vehicle-purchase",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v5",
+    "run_timestamp_utc": "2026-08-18T03:05:44.812587+00:00",
+    "run_variant": "two_stage_leaf_verifier",
+    "primary_issue": "vehicle-purchase",
+    "sub_issue": null,
+    "sub_issue_evidence": null,
+    "issue_evidence": "I was looking on your website that you have [ORGANIZATION] Shanna L Le Miniban for the pasture that's on sale?",
+    "products_services_mentioned": [],
+    "resolution_status": "unknown",
+    "resolution_evidence": null,
+    "action_attempts": [
+      {
+        "action": "check on availability and some options",
+        "outcome": "unknown",
+        "evidence": "Let me just check with my [OCCUPATION] to see what the status of that is and check on availability and some options."
+      }
+    ],
+    "escalation_transfer": "no",
+    "callback_promised": "yes",
+    "repeat_call_flag": "yes",
+    "explicit_hold_seconds": 0,
+    "evidence_spans": [
+      {
+        "field": "issue",
+        "quote": "I was looking on your website that you have [ORGANIZATION] Shanna L Le Miniban for the pasture that's on sale?"
+      },
+      {
+        "field": "hold_duration",
+        "quote": "Should only take me [DURATION] [DURATION] [DURATION] [DURATION]."
+      }
+    ],
+    "sub_issue_verification_status": "abstained",
+    "extraction_status": "success",
+    "extraction_error": null,
+    "actions_attempted_count": 1,
+    "extraction_runtime_seconds": 40.73,
+    "validation_flags": [],
+    "validation_passed": true,
+    "uncertainty_flags": [
+      "resolution_unknown"
+    ],
+    "uncertainty_level": "medium"
+  },
+  {
+    "file_id": "3d50bb14711647f38c3fe98c134041bf_transcript",
+    "pilot_position": 2,
+    "transcript_words": 703,
+    "pilot_prior_primary_issue": "vehicle-inventory",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v5",
+    "run_timestamp_utc": "2026-08-18T03:06:25.549606+00:00",
+    "run_variant": "two_stage_leaf_verifier",
+    "primary_issue": "vehicle-purchase",
+    "sub_issue": null,
+    "sub_issue_evidence": null,
+    "issue_evidence": "Do you have any forester wildernesses on your lot right now?",
+    "products_services_mentioned": [],
+    "resolution_status": "unknown",
+    "resolution_evidence": null,
+    "action_attempts": [
+      {
+        "action": "transfer call",
+        "outcome": "successful",
+        "evidence": "Please hold while I transfer your call."
+      },
+      {
+        "action": "take a look at inventory",
+        "outcome": "unknown",
+        "evidence": "Let me take a look."
+      },
+      {
+        "action": "check ETA on delivery",
+        "outcome": "unknown",
+        "evidence": "Take your time. I called you out of the blue so appreciate call you."
+      },
+      {
+        "action": "provide price information",
+        "outcome": "successful",
+        "evidence": "What are you selling it for when it comes in?"
+      }
+    ],
+    "escalation_transfer": "no",
+    "callback_promised": "yes",
+    "repeat_call_flag": "yes",
+    "explicit_hold_seconds": 0,
+    "evidence_spans": [
+      {
+        "field": "issue",
+        "quote": "Do you have any forester wildernesses on your lot right now?"
+      },
+      {
+        "field": "resolution",
+        "quote": "We don't currently have any on the lot but we do have some coming in that we would be able to secure with the deposit."
+      }
+    ],
+    "sub_issue_verification_status": "abstained",
+    "extraction_status": "success",
+    "extraction_error": null,
+    "actions_attempted_count": 4,
+    "extraction_runtime_seconds": 40.53,
+    "validation_flags": [],
+    "validation_passed": true,
+    "uncertainty_flags": [
+      "resolution_unknown"
+    ],
+    "uncertainty_level": "medium"
+  },
+  {
+    "file_id": "2cfa5c04aeaa4c99baa997220c6c17eb_transcript",
+    "pilot_position": 3,
+    "transcript_words": 1083,
+    "pilot_prior_primary_issue": "vehicle-lease",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v5",
+    "run_timestamp_utc": "2026-08-18T03:07:06.087404+00:00",
+    "run_variant": "two_stage_leaf_verifier",
+    "primary_issue": "vehicle-lease",
+    "sub_issue": "lease-terms",
+    "sub_issue_evidence": "I'm looking to lease either now in the next [DURATION] [DURATION] depending on what deal that I can get.",
+    "issue_evidence": "I'm looking to lease either now in the next [DURATION] [DURATION] depending on what deal that I can get.",
+    "products_services_mentioned": [],
+    "resolution_status": "unknown",
+    "resolution_evidence": null,
+    "action_attempts": [
+      {
+        "action": "check for available vehicles",
+        "outcome": "unknown",
+        "evidence": "I can definitely check for you."
+      },
+      {
+        "action": "transfer call to another agent",
+        "outcome": "successful",
+        "evidence": "Let me transfer you to the person's voicemail and then leave a detailed message and he will return your call. Please hold."
+      }
+    ],
+    "escalation_transfer": "no",
+    "callback_promised": "no",
+    "repeat_call_flag": "no",
+    "explicit_hold_seconds": 0,
+    "evidence_spans": [
+      {
+        "field": "issue",
+        "quote": "I'm looking to lease either now in the next [DURATION] [DURATION] depending on what deal that I can get."
+      },
+      {
+        "field": "hold_duration",
+        "quote": "Please hold."
+      }
+    ],
+    "sub_issue_verification_status": "verified",
+    "extraction_status": "success",
+    "extraction_error": null,
+    "actions_attempted_count": 2,
+    "extraction_runtime_seconds": 52.11,
+    "validation_flags": [],
+    "validation_passed": true,
+    "uncertainty_flags": [
+      "resolution_unknown"
+    ],
+    "uncertainty_level": "medium"
+  },
+  {
+    "file_id": "0c6d9d1d95f74325949f51dd352d8c3f_transcript",
+    "pilot_position": 4,
+    "transcript_words": 608,
+    "pilot_prior_primary_issue": "vehicle-information",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v5",
+    "run_timestamp_utc": "2026-08-18T03:07:58.188775+00:00",
+    "run_variant": "two_stage_leaf_verifier",
+    "primary_issue": "vehicle-information",
+    "sub_issue": null,
+    "sub_issue_evidence": null,
+    "issue_evidence": "I'm trying to find out when my warranties up on my vehicle, what's going on with the vehicle.",
+    "products_services_mentioned": [],
+    "resolution_status": "resolved",
+    "resolution_evidence": "So it looks like the basic warranty is good for until [DATE] [DATE], [PHONE_NUMBER] [DATE] [DATE] or 36,000 miles.",
+    "action_attempts": [
+      {
+        "action": "reach out to my supervisor for you so we can go over some more warranty information",
+        "outcome": "successful",
+        "evidence": "I'm going to reach out and try to grab one of my [OCCUPATION] for you so we can go over some more warranty information."
+      }
+    ],
+    "escalation_transfer": "no",
+    "callback_promised": "yes",
+    "repeat_call_flag": "yes",
+    "explicit_hold_seconds": 0,
+    "evidence_spans": [
+      {
+        "field": "issue",
+        "quote": "I'm trying to find out when my warranties up on my vehicle, what's going on with the vehicle."
+      },
+      {
+        "field": "resolution",
+        "quote": "So it looks like the basic warranty is good for until [DATE] [DATE], [PHONE_NUMBER] [DATE] [DATE] or 36,000 miles."
+      }
+    ],
+    "sub_issue_verification_status": "abstained",
+    "extraction_status": "success",
+    "extraction_error": null,
+    "actions_attempted_count": 1,
+    "extraction_runtime_seconds": 55.78,
+    "validation_flags": [],
+    "validation_passed": true,
+    "uncertainty_flags": [],
+    "uncertainty_level": "low"
+  },
+  {
+    "file_id": "2d9725b4024b46f8b72a572928fc671f_transcript",
+    "pilot_position": 5,
+    "transcript_words": 350,
+    "pilot_prior_primary_issue": "service-booking",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v5",
+    "run_timestamp_utc": "2026-08-18T03:08:53.969297+00:00",
+    "run_variant": "two_stage_leaf_verifier",
+    "primary_issue": "vehicle-information",
+    "sub_issue": null,
+    "sub_issue_evidence": null,
+    "issue_evidence": "I was just wondering how much of detailing costs.",
+    "products_services_mentioned": [],
+    "resolution_status": "unknown",
+    "resolution_evidence": null,
+    "action_attempts": [],
+    "escalation_transfer": "no",
+    "callback_promised": "no",
+    "repeat_call_flag": "no",
+    "explicit_hold_seconds": 0,
+    "evidence_spans": [],
+    "sub_issue_verification_status": "abstained",
+    "extraction_status": "success",
+    "extraction_error": null,
+    "actions_attempted_count": 0,
+    "extraction_runtime_seconds": 31.92,
+    "validation_flags": [],
+    "validation_passed": true,
+    "uncertainty_flags": [
+      "resolution_unknown"
+    ],
+    "uncertainty_level": "medium"
+  },
+  {
+    "file_id": "2a31125d6fb34fb09ea5955c5be07a1f_transcript",
+    "pilot_position": 6,
+    "transcript_words": 3020,
+    "pilot_prior_primary_issue": "account-access",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v5",
+    "run_timestamp_utc": "2026-08-18T03:09:25.901951+00:00",
+    "run_variant": "two_stage_leaf_verifier",
+    "primary_issue": "account-access",
+    "sub_issue": null,
+    "sub_issue_evidence": null,
+    "issue_evidence": "user is unable to access their account due to incorrect password or username.",
+    "products_services_mentioned": [
+      "account-acces",
+      "password-reset"
+    ],
+    "resolution_status": "resolved",
+    "resolution_evidence": "user was able to reset their password and gain access to their account.",
+    "action_attempts": [
+      {
+        "action": "password reset",
+        "outcome": "successful",
+        "evidence": "user was able to reset their password and gain access to their account."
+      }
+    ],
+    "escalation_transfer": "no",
+    "callback_promised": "yes",
+    "repeat_call_flag": "no",
+    "explicit_hold_seconds": 0,
+    "evidence_spans": [],
+    "sub_issue_verification_status": "verifier_failed",
+    "extraction_status": "success",
+    "extraction_error": null,
+    "actions_attempted_count": 1,
+    "extraction_runtime_seconds": 81.2,
+    "validation_flags": [],
+    "validation_passed": true,
+    "uncertainty_flags": [],
+    "uncertainty_level": "low"
+  },
+  {
+    "file_id": "1e4bc77e58f64f4cbb0d7ceb12c409c7_transcript",
+    "pilot_position": 7,
+    "transcript_words": 1521,
+    "pilot_prior_primary_issue": "payment-billing",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v5",
+    "run_timestamp_utc": "2026-08-18T03:10:47.115605+00:00",
+    "run_variant": "two_stage_leaf_verifier",
+    "primary_issue": "payment-billing",
+    "sub_issue": null,
+    "sub_issue_evidence": null,
+    "issue_evidence": "I'm trying to make a payment on [ORGANIZATION] [ORGANIZATION] and I don't have any information on how to do it and I'm putting the VIN number and everything and it looks like I'm not registered anywhere in there.",
+    "products_services_mentioned": [],
+    "resolution_status": "unknown",
+    "resolution_evidence": null,
+    "action_attempts": [
+      {
+        "action": "research",
+        "outcome": "unknown",
+        "evidence": "Let me put you on a quick hold and try to do some research and see if someone is aware."
+      }
+    ],
+    "escalation_transfer": "no",
+    "callback_promised": "yes",
+    "repeat_call_flag": "yes",
+    "explicit_hold_seconds": 0,
+    "evidence_spans": [],
+    "sub_issue_verification_status": "abstained",
+    "extraction_status": "success",
+    "extraction_error": null,
+    "actions_attempted_count": 1,
+    "extraction_runtime_seconds": 53.55,
+    "validation_flags": [],
+    "validation_passed": true,
+    "uncertainty_flags": [
+      "resolution_unknown"
+    ],
+    "uncertainty_level": "medium"
+  },
+  {
+    "file_id": "3eb2551b219c451298eba7cfee06e5e0_transcript",
+    "pilot_position": 8,
+    "transcript_words": 1553,
+    "pilot_prior_primary_issue": "complaint-escalation",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v5",
+    "run_timestamp_utc": "2026-08-18T03:11:40.686017+00:00",
+    "run_variant": "two_stage_leaf_verifier",
+    "primary_issue": "vehicle-purchase",
+    "sub_issue": null,
+    "sub_issue_evidence": null,
+    "issue_evidence": "I wanted to ask a question.",
+    "products_services_mentioned": [],
+    "resolution_status": "unknown",
+    "resolution_evidence": null,
+    "action_attempts": [],
+    "escalation_transfer": "no",
+    "callback_promised": "yes",
+    "repeat_call_flag": "yes",
+    "explicit_hold_seconds": 0,
+    "evidence_spans": [],
+    "sub_issue_verification_status": "abstained",
+    "extraction_status": "success",
+    "extraction_error": null,
+    "actions_attempted_count": 0,
+    "extraction_runtime_seconds": 49.58,
+    "validation_flags": [],
+    "validation_passed": true,
+    "uncertainty_flags": [
+      "resolution_unknown"
+    ],
+    "uncertainty_level": "medium"
+  }
+]

@@ -1,0 +1,63 @@
+issue_label,action_outcome,resolution_status,path_observations,calls,low_uncertainty_paths
+vehicle-purchase :: purchase-process,unknown,unknown,161,129,0
+vehicle-purchase :: availability-check,unknown,unknown,151,115,0
+vehicle-purchase :: purchase-process,successful,unknown,90,80,0
+vehicle-purchase :: availability-check,successful,unknown,82,73,0
+vehicle-purchase :: purchase-process,successful,resolved,54,47,54
+vehicle-inventory :: vehicle-location,unknown,unknown,51,39,0
+vehicle-purchase :: purchase-process,unknown,resolved,25,25,25
+vehicle-purchase :: availability-check,successful,resolved,25,23,25
+vehicle-lease :: lease-terms,unknown,unknown,27,18,0
+vehicle-information :: vehicle-specifications,successful,resolved,20,18,20
+vehicle-inventory :: vehicle-location,successful,unknown,20,18,0
+vehicle-information :: vehicle-specifications,unknown,unknown,20,15,0
+vehicle-purchase :: availability-check,unknown,resolved,14,14,14
+vehicle-inventory :: vehicle-location,successful,resolved,17,12,17
+vehicle-information :: vehicle-specifications,unknown,resolved,12,12,12
+vehicle-information :: vehicle-specifications,successful,unknown,14,11,0
+service-booking :: book-service,successful,resolved,11,9,11
+vehicle-purchase,successful,resolved,7,7,7
+vehicle-lease :: lease-terms,successful,unknown,7,6,0
+vehicle-purchase :: availability-check,unsuccessful,unknown,4,4,0
+vehicle-purchase :: purchase-process,unsuccessful,unknown,4,4,0
+account-access,unknown,unknown,4,3,0
+service-booking :: book-service,unknown,resolved,3,3,3
+service-issue :: service-quality,unknown,unknown,3,3,0
+vehicle-inventory :: vehicle-location,unknown,resolved,3,3,3
+vehicle-inventory :: vehicle-location,unsuccessful,unknown,3,3,0
+vehicle-lease :: lease-terms,successful,resolved,3,3,3
+product-support,unknown,unknown,3,2,0
+vehicle-purchase,unknown,unknown,3,2,0
+service-booking :: book-service,unknown,unknown,2,2,0
+service-issue,unknown,unknown,2,2,0
+service-issue :: service-quality,successful,resolved,2,2,2
+vehicle-information,successful,unknown,2,2,0
+vehicle-purchase,successful,unknown,2,2,0
+vehicle-purchase,unknown,resolved,2,2,2
+complaint-escalation :: agent-complaint,unknown,unknown,2,1,0
+vehicle-purchase :: availability-check,unsuccessful,unresolved,2,1,2
+account-access,successful,resolved,1,1,1
+account-access,unknown,resolved,1,1,1
+account-access :: account-update,successful,resolved,1,1,1
+lost-items,successful,resolved,1,1,1
+lost-items :: item-lost,successful,resolved,1,1,1
+lost-items :: item-lost,unknown,resolved,1,1,1
+payment-billing :: payment-failed,successful,resolved,1,1,1
+payment-billing :: payment-failed,unknown,resolved,1,1,1
+payment-billing :: payment-failed,unknown,unknown,1,1,0
+product-support,successful,unknown,1,1,0
+service-booking,unknown,unknown,1,1,0
+service-booking :: book-service,successful,unknown,1,1,0
+service-booking :: book-service,unsuccessful,unknown,1,1,0
+service-booking :: reschedule-service,successful,resolved,1,1,1
+service-issue,successful,unknown,1,1,0
+service-issue :: service-delay,unknown,unknown,1,1,0
+service-issue :: service-quality,successful,unknown,1,1,0
+service-issue :: service-quality,unknown,resolved,1,1,1
+vehicle-information,successful,resolved,1,1,1
+vehicle-information,unknown,resolved,1,1,1
+vehicle-information :: vehicle-specifications,unsuccessful,resolved,1,1,1
+vehicle-information :: vehicle-specifications,unsuccessful,unknown,1,1,0
+vehicle-lease :: lease-terms,unknown,resolved,1,1,1
+vehicle-purchase,successful,unresolved,1,1,1
+vehicle-purchase,unsuccessful,unresolved,1,1,1

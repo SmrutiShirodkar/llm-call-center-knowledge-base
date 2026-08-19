@@ -1,0 +1,39 @@
+issue_label,action_label,action_outcome,resolution_status,observed_paths,calls,support_eligible
+vehicle-purchase :: availability-check,transfer,successful,unknown,19,19,True
+vehicle-purchase :: purchase-process,transfer,successful,unknown,16,15,True
+vehicle-purchase :: availability-check,transfer,unknown,unknown,13,13,True
+vehicle-purchase :: purchase-process,transfer,successful,resolved,12,12,True
+vehicle-purchase :: purchase-process,transfer,unknown,unknown,11,11,True
+vehicle-purchase :: availability-check,hold,unknown,unknown,9,9,True
+vehicle-inventory :: vehicle-location,transfer,successful,unknown,6,6,True
+vehicle-purchase :: availability-check,check_availability,unknown,unknown,6,6,True
+vehicle-purchase :: availability-check,check availability of vehicle,unknown,unknown,5,5,True
+service-booking :: book-service,book-service,successful,resolved,4,4,True
+vehicle-inventory :: vehicle-location,call-back,unknown,unknown,4,4,True
+vehicle-inventory :: vehicle-location,hold,unknown,unknown,4,4,True
+vehicle-inventory :: vehicle-location,transfer,unknown,unknown,4,4,True
+vehicle-lease :: lease-terms,transfer,unknown,unknown,4,4,True
+vehicle-purchase :: availability-check,check availability,unknown,unknown,4,4,True
+vehicle-purchase :: purchase-process,check_availability,unknown,unknown,4,4,True
+vehicle-purchase :: purchase-process,credit application,unknown,unknown,4,4,True
+service-booking :: book-service,reschedule-service,successful,resolved,4,3,True
+account-access,transfer,unknown,unknown,3,3,True
+vehicle-inventory :: vehicle-location,call back,unknown,unknown,3,3,True
+vehicle-inventory :: vehicle-location,check availability,unknown,unknown,3,3,True
+vehicle-inventory :: vehicle-location,check inventory,unknown,unknown,3,3,True
+vehicle-inventory :: vehicle-location,check_availability,unknown,unknown,3,3,True
+vehicle-lease :: lease-terms,quote,unknown,unknown,3,3,True
+vehicle-purchase :: availability-check,call back,unknown,unknown,3,3,True
+vehicle-purchase :: availability-check,call-back,unknown,unknown,3,3,True
+vehicle-purchase :: availability-check,check availability,successful,unknown,3,3,True
+vehicle-purchase :: availability-check,check inventory,unknown,unknown,3,3,True
+vehicle-purchase :: availability-check,hold,successful,unknown,3,3,True
+vehicle-purchase :: availability-check,hold,unknown,resolved,3,3,True
+vehicle-purchase :: availability-check,send credit application,successful,unknown,3,3,True
+vehicle-purchase :: availability-check,transfer,successful,resolved,3,3,True
+vehicle-purchase :: purchase-process,check availability,unknown,unknown,3,3,True
+vehicle-purchase :: purchase-process,check availability of vehicle,unknown,unknown,3,3,True
+vehicle-purchase :: purchase-process,escalate,unknown,unknown,3,3,True
+vehicle-purchase :: purchase-process,hold,unknown,unknown,3,3,True
+vehicle-purchase :: purchase-process,provide vehicle information,successful,unknown,3,3,True
+vehicle-purchase :: purchase-process,quote price,unknown,unknown,3,3,True

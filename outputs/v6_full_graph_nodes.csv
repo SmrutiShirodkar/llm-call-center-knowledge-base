@@ -1,0 +1,558 @@
+node_id,node_type,label
+issue::vehicle-purchase :: availability-check,issue,vehicle-purchase :: availability-check
+resolution::unknown,resolution,unknown
+issue::vehicle-purchase :: purchase-process,issue,vehicle-purchase :: purchase-process
+resolution::resolved,resolution,resolved
+action::check availability of highlander hybrid,action,check availability of highlander hybrid
+outcome::successful,action_outcome,successful
+action::provide price information,action,provide price information
+outcome::unknown,action_outcome,unknown
+action::trade-in,action,trade-in
+action::email,action,email
+issue::vehicle-inventory :: vehicle-location,issue,vehicle-inventory :: vehicle-location
+action::hold,action,hold
+action::call-back,action,call-back
+action::check inventory,action,check inventory
+action::search for similar vehicle,action,search for similar vehicle
+action::text information to customer,action,text information to customer
+action::send build sheet to customer,action,send build sheet to customer
+issue::vehicle-lease :: lease-terms,issue,vehicle-lease :: lease-terms
+action::schedule an appointment,action,schedule an appointment
+action::transfer,action,transfer
+action::provide_inventory,action,provide_inventory
+issue::service-issue,issue,service-issue
+action::reschedule-service,action,reschedule-service
+action::callback,action,callback
+action::provide information about the trailer's specifications,action,provide information about the trailer's specifications
+action::check availability of vehicle,action,check availability of vehicle
+action::provide total price,action,provide total price
+outcome::unsuccessful,action_outcome,unsuccessful
+action::provide monthly payment,action,provide monthly payment
+action::credit application,action,credit application
+action::appointment scheduling,action,appointment scheduling
+action::text screenshot to customer,action,text screenshot to customer
+action::send credit application via email,action,send credit application via email
+action::offer invoice pricing,action,offer invoice pricing
+action::quote delivery fee,action,quote delivery fee
+action::offer trade-in incentive,action,offer trade-in incentive
+action::schedule appointment,action,schedule appointment
+action::check with a [occupation],action,check with a [occupation]
+action::send pictures,action,send pictures
+action::check availability of vehicle on lot,action,check availability of vehicle on lot
+action::verify allocation of vehicle,action,verify allocation of vehicle
+action::provide receipt,action,provide receipt
+issue::account-access :: account-update,issue,account-access :: account-update
+action::gather information,action,gather information
+action::send pricing,action,send pricing
+action::check availability,action,check availability
+action::provide rebate information,action,provide rebate information
+action::deliver the car and bring back his trade,action,deliver the car and bring back his trade
+action::quote,action,quote
+action::run stock number in key system,action,run stock number in key system
+action::place on hold,action,place on hold
+issue::vehicle-information :: vehicle-specifications,issue,vehicle-information :: vehicle-specifications
+action::change-battery,action,change-battery
+action::escalate,action,escalate
+issue::payment-billing :: payment-failed,issue,payment-billing :: payment-failed
+action::payment arrangement,action,payment arrangement
+action::payment processing,action,payment processing
+action::submit order,action,submit order
+action::transfer information,action,transfer information
+action::check_availability,action,check_availability
+action::call_customer,action,call_customer
+action::price vehicles out,action,price vehicles out
+action::get numbers,action,get numbers
+action::get a paper quote,action,get a paper quote
+issue::service-booking :: book-service,issue,service-booking :: book-service
+action::schedule a service appointment,action,schedule a service appointment
+issue::vehicle-purchase,issue,vehicle-purchase
+action::provide_phone_number,action,provide_phone_number
+action::break down pricing sheets and give a quote,action,break down pricing sheets and give a quote
+action::find out what the difference is,action,find out what the difference is
+action::research,action,research
+action::reservation,action,reservation
+action::look up specials,action,look up specials
+action::provide information on four season campers,action,provide information on four season campers
+action::pull up the vehicle information,action,pull up the vehicle information
+action::check the window sticker,action,check the window sticker
+issue::product-support,issue,product-support
+action::find information,action,find information
+action::facilitate financing,action,facilitate financing
+action::email sales menu,action,email sales menu
+issue::lost-items :: item-lost,issue,lost-items :: item-lost
+action::get-credit-report,action,get-credit-report
+action::send picture,action,send picture
+action::check price,action,check price
+action::pull up information,action,pull up information
+action::appraise trade-in vehicle,action,appraise trade-in vehicle
+action::drop vehicle off today,action,drop vehicle off today
+action::pickup-vehicle-for-testing,action,pickup-vehicle-for-testing
+action::customized lease proposal,action,customized lease proposal
+action::transfer to another agent,action,transfer to another agent
+action::dig for msrp and shoot email with it,action,dig for msrp and shoot email with it
+action::pull trade in value,action,pull trade in value
+action::cancel service contract,action,cancel service contract
+action::look at the vehicle,action,look at the vehicle
+action::provide information about vehicle prices,action,provide information about vehicle prices
+action::send spec sheet and provide numbers,action,send spec sheet and provide numbers
+action::call back,action,call back
+action::provide directions,action,provide directions
+action::send text with directions,action,send text with directions
+action::call,action,call
+action::send credit application,action,send credit application
+action::provide directions to the dealership,action,provide directions to the dealership
+action::wire transfer,action,wire transfer
+action::drive car out today,action,drive car out today
+action::schedule for tomorrow or thursday,action,schedule for tomorrow or thursday
+action::email information to customer,action,email information to customer
+action::send link to submit credit,action,send link to submit credit
+action::send vin to vehicle,action,send vin to vehicle
+action::get photo of driver's licenses,action,get photo of driver's licenses
+action::offer to get customer a deal,action,offer to get customer a deal
+action::send report,action,send report
+action::set appointment,action,set appointment
+action::send_link,action,send_link
+action::book-service,action,book-service
+action::take order,action,take order
+action::send confirmation,action,send confirmation
+action::provide-links,action,provide-links
+action::check availability of l models,action,check availability of l models
+action::offer alternative options,action,offer alternative options
+action::send more info,action,send more info
+action::put a hitch on the car,action,put a hitch on the car
+action::locate vehicle,action,locate vehicle
+action::provide carfax,action,provide carfax
+action::email carfax,action,email carfax
+issue::vehicle-information,issue,vehicle-information
+action::text the customer with a pickup option,action,text the customer with a pickup option
+action::reach out to my supervisor for you so we can go over some more warranty information,action,reach out to my supervisor for you so we can go over some more warranty information
+action::send pictures of the vehicle,action,send pictures of the vehicle
+action::provide_stock_number,action,provide_stock_number
+action::confirm_availability,action,confirm_availability
+action::transfer_call,action,transfer_call
+action::get estimate on markup,action,get estimate on markup
+action::transfer call,action,transfer call
+action::discuss pricing,action,discuss pricing
+action::send application via email,action,send application via email
+action::schedule appointment for title transfer,action,schedule appointment for title transfer
+action::availability-check,action,availability-check
+action::pricing-details,action,pricing-details
+action::set up an appointment,action,set up an appointment
+action::take a deposit,action,take a deposit
+action::process payment over phone,action,process payment over phone
+action::offer,action,offer
+action::provide information about part availability,action,provide information about part availability
+action::offer to sell separate parts,action,offer to sell separate parts
+action::give a call back,action,give a call back
+action::send link to vehicle,action,send link to vehicle
+action::work up lease for customer,action,work up lease for customer
+action::quote price,action,quote price
+action::check availability of specific truck,action,check availability of specific truck
+action::offer alternative trucks,action,offer alternative trucks
+action::get information about vehicle,action,get information about vehicle
+action::send trade questionnaire,action,send trade questionnaire
+action::hold on one second,action,hold on one second
+action::call my husband also,action,call my husband also
+action::send link to dealership website,action,send link to dealership website
+action::take pictures of car,action,take pictures of car
+action::make an offer,action,make an offer
+action::transfer the call,action,transfer the call
+action::add rebate to deal,action,add rebate to deal
+action::rework down payment,action,rework down payment
+action::run this by my used [occupation] [occupation],action,run this by my used [occupation] [occupation]
+action::provide price range,action,provide price range
+action::check in the morning for you to see what the probability is,action,check in the morning for you to see what the probability is
+action::text me the vin number and the mileage on your 2018amg mercedes,action,text me the vin number and the mileage on your 2018amg mercedes
+action::inquire on the availability of this vehicle,action,inquire on the availability of this vehicle
+action::get a little good list compiled up and send pictures,action,get a little good list compiled up and send pictures
+action::get the highlander brought over,action,get the highlander brought over
+action::offer a deal,action,offer a deal
+action::explain warranty details,action,explain warranty details
+action::provide vehicle information,action,provide vehicle information
+action::offer vehicle for sale,action,offer vehicle for sale
+action::send return label,action,send return label
+action::receive title,action,receive title
+action::provide_price_info,action,provide_price_info
+action::compare_prices,action,compare_prices
+action::offer_deal,action,offer_deal
+action::schedule_visit,action,schedule_visit
+action::get a price estimate on parts and labor,action,get a price estimate on parts and labor
+action::diagnose the issue with the ac compressor,action,diagnose the issue with the ac compressor
+action::order parts for repair,action,order parts for repair
+action::put something together on that,action,put something together on that
+action::order that,action,order that
+action::send carfax report,action,send carfax report
+action::email carfax report,action,email carfax report
+action::take-order,action,take-order
+action::send pricing information,action,send pricing information
+action::fill out credit app,action,fill out credit app
+action::pull up the window sticker,action,pull up the window sticker
+action::search for the gvwr rating,action,search for the gvwr rating
+action::take information and put in system,action,take information and put in system
+action::send pictures of inside and outside and vin number along with mileage,action,send pictures of inside and outside and vin number along with mileage
+action::provide price quote,action,provide price quote
+action::quote options for warranty coverage,action,quote options for warranty coverage
+action::email quote options,action,email quote options
+issue::lost-items,issue,lost-items
+action::offer to reserve vehicle,action,offer to reserve vehicle
+action::check vehicle specifications,action,check vehicle specifications
+action::offer used vehicle,action,offer used vehicle
+action::provide pricing information,action,provide pricing information
+action::transfer or escalate,action,transfer or escalate
+action::reserve vehicle,action,reserve vehicle
+action::look up the age phone number,action,look up the age phone number
+action::check availability of a specific vehicle,action,check availability of a specific vehicle
+action::check price of a specific vehicle,action,check price of a specific vehicle
+action::provide-vehicle-information,action,provide-vehicle-information
+action::show vehicle,action,show vehicle
+action::provide shipping information,action,provide shipping information
+action::run the numbers,action,run the numbers
+action::text me back a picture of the vin and the odometer,action,text me back a picture of the vin and the odometer
+issue::account-access,issue,account-access
+action::provide_diagnostic_info,action,provide_diagnostic_info
+action::quote_diagnostic_charge,action,quote_diagnostic_charge
+action::check the lot to see whether that vehicle is still here,action,check the lot to see whether that vehicle is still here
+action::lookup inventory,action,lookup inventory
+action::provide phone number,action,provide phone number
+action::read out phone number,action,read out phone number
+action::send video of vehicle,action,send video of vehicle
+action::email pricing and deposit link,action,email pricing and deposit link
+action::negotiate numbers,action,negotiate numbers
+action::send bill sheet,action,send bill sheet
+action::order vehicle,action,order vehicle
+action::provide contact information,action,provide contact information
+action::check credit information,action,check credit information
+action::check order status,action,check order status
+action::offer price,action,offer price
+action::send link,action,send link
+action::email account information,action,email account information
+action::check inventory online,action,check inventory online
+action::send_pictures,action,send_pictures
+action::send text,action,send text
+action::pick up at train station,action,pick up at train station
+action::text customer with credit application link,action,text customer with credit application link
+action::text,action,text
+action::take a deposit on the vehicle,action,take a deposit on the vehicle
+action::deliver the vehicle,action,deliver the vehicle
+action::try to find someone else that might know a little bit more about this ramsey vehicle,action,try to find someone else that might know a little bit more about this ramsey vehicle
+action::send information via email,action,send information via email
+action::provide information about available corolla models,action,provide information about available corolla models
+action::offer to let customer test drive the car,action,offer to let customer test drive the car
+action::inquire about financing options,action,inquire about financing options
+action::transfer or escalate the call,action,transfer or escalate the call
+action::email information,action,email information
+action::pull vehicle up,action,pull vehicle up
+action::text application,action,text application
+action::send information via text,action,send information via text
+action::take_pictures,action,take_pictures
+action::take_picture,action,take_picture
+action::take_down_card_information,action,take_down_card_information
+action::quote-options,action,quote-options
+action::provide_vehicle_info,action,provide_vehicle_info
+action::check price and availability,action,check price and availability
+action::get with manager,action,get with manager
+action::run to the vehicle and take pictures,action,run to the vehicle and take pictures
+action::provide finance lien holder information,action,provide finance lien holder information
+action::tow the vehicle to a service location,action,tow the vehicle to a service location
+action::provide information,action,provide information
+action::lookup vehicle availability,action,lookup vehicle availability
+action::confirm vehicle price,action,confirm vehicle price
+issue::service-issue :: service-quality,issue,service-issue :: service-quality
+action::check on availability and some options,action,check on availability and some options
+action::look at a car in stock,action,look at a car in stock
+action::schedule_test_drive,action,schedule_test_drive
+action::inquire_about_price,action,inquire_about_price
+action::provide information about purchasing a vehicle,action,provide information about purchasing a vehicle
+action::offer to deliver the vehicle,action,offer to deliver the vehicle
+action::offer_alternative,action,offer_alternative
+action::offer alternative vehicle,action,offer alternative vehicle
+action::put you in the system and i will email you a out the door cost for that [organization] navigator,action,put you in the system and i will email you a out the door cost for that [organization] navigator
+action::schedule service appointment,action,schedule service appointment
+action::attempt to resolve issue,action,attempt to resolve issue
+action::send email with credit application,action,send email with credit application
+action::take down phone number,action,take down phone number
+action::provide trade-in information,action,provide trade-in information
+issue::vehicle-information :: feature-inquiry,issue,vehicle-information :: feature-inquiry
+action::save information and store in the system,action,save information and store in the system
+issue::service-booking :: reschedule-service,issue,service-booking :: reschedule-service
+action::pull up account,action,pull up account
+action::blind appraisal,action,blind appraisal
+action::negotiate price,action,negotiate price
+action::locate car and take pictures,action,locate car and take pictures
+action::schedule-appointment,action,schedule-appointment
+action::resubmit application,action,resubmit application
+action::check on storage and tickets,action,check on storage and tickets
+action::text customer with pictures and payoff information,action,text customer with pictures and payoff information
+action::finance application,action,finance application
+action::provide_price,action,provide_price
+action::offer_trade_in,action,offer_trade_in
+action::pull up through [organization] website here,action,pull up through [organization] website here
+action::offer deal,action,offer deal
+action::search for a car with under 30 miles,action,search for a car with under 30 miles
+action::place order,action,place order
+action::take the keys out of the key machine and get everything correct so that way the vehicle is available and ready for you tomorrow at [time],action,take the keys out of the key machine and get everything correct so that way the vehicle is available and ready for you tomorrow at [time]
+action::email msrp,action,email msrp
+action::trade-in evaluation,action,trade-in evaluation
+issue::other,issue,other
+action::pre-order,action,pre-order
+action::share-reason,action,share-reason
+action::schedule test drive,action,schedule test drive
+action::send email with link to vehicles,action,send email with link to vehicles
+action::call over to my [occupation],action,call over to my [occupation]
+action::send email with release of liability,action,send email with release of liability
+action::offer_vehicle_trade-in,action,offer_vehicle_trade-in
+action::schedule_vehicle_appraisal,action,schedule_vehicle_appraisal
+action::offer_vehicle_selection,action,offer_vehicle_selection
+action::check vehicle availability,action,check vehicle availability
+action::run a walk-around inspection,action,run a walk-around inspection
+action::take-video,action,take-video
+action::check vehicle,action,check vehicle
+action::research sound system,action,research sound system
+action::texting customer with information,action,texting customer with information
+action::password reset,action,password reset
+action::follow up with customer,action,follow up with customer
+action::check allocation,action,check allocation
+action::notify customer of availability,action,notify customer of availability
+action::run vin number check,action,run vin number check
+action::schedule oil change,action,schedule oil change
+action::make a deal,action,make a deal
+action::value trade,action,value trade
+action::schedule-new-appointment,action,schedule-new-appointment
+action::drop off vehicle,action,drop off vehicle
+action::pre-approval,action,pre-approval
+action::refund,action,refund
+action::take information and give it to my [occupation] so we can go ahead and run the credit for her,action,take information and give it to my [occupation] so we can go ahead and run the credit for her
+action::reach back,action,reach back
+action::diagnosis,action,diagnosis
+action::repair,action,repair
+action::email application link,action,email application link
+action::provide numbers,action,provide numbers
+action::give discount,action,give discount
+action::send email with vehicle details,action,send email with vehicle details
+action::run a credit check,action,run a credit check
+action::list_vehicle,action,list_vehicle
+action::check file and information with boss,action,check file and information with boss
+action::schedule return appointment,action,schedule return appointment
+action::sent text message with contact info,action,sent text message with contact info
+action::check on a vehicle's availability and price,action,check on a vehicle's availability and price
+action::put customer on hold,action,put customer on hold
+action::check information regarding your deal,action,check information regarding your deal
+"action::review all the information, check what we have in store and everything",action,"review all the information, check what we have in store and everything"
+action::contact you soon,action,contact you soon
+action::schedule something probably later this week coming up,action,schedule something probably later this week coming up
+action::negotiate_price,action,negotiate_price
+action::check_financing_options,action,check_financing_options
+action::propose_price_reduction,action,propose_price_reduction
+action::send documents,action,send documents
+action::take picture and send vin number,action,take picture and send vin number
+action::send email with quote and build sheet,action,send email with quote and build sheet
+action::offer alternative vehicles,action,offer alternative vehicles
+action::hold vehicle,action,hold vehicle
+action::look up your account,action,look up your account
+action::search for x threes and match something similar,action,search for x threes and match something similar
+action::check on availability,action,check on availability
+action::send pictures of the part,action,send pictures of the part
+action::text a phone number,action,text a phone number
+action::send photos and videos of the vehicle,action,send photos and videos of the vehicle
+action::provide information about the vehicle's features,action,provide information about the vehicle's features
+action::provide information about the vehicle's condition,action,provide information about the vehicle's condition
+action::price vehicle,action,price vehicle
+action::calculate trade-in value,action,calculate trade-in value
+action::run some numbers,action,run some numbers
+action::order,action,order
+action::send email,action,send email
+action::coordinate with my [occupation] and give you a call back,action,coordinate with my [occupation] and give you a call back
+action::test drive,action,test drive
+action::pre-qualification,action,pre-qualification
+action::offer_alternative_model,action,offer_alternative_model
+action::send information on the vehicle,action,send information on the vehicle
+action::send video of the vehicle,action,send video of the vehicle
+action::send email with pricing information and brochure,action,send email with pricing information and brochure
+action::take pictures and video of the vehicle,action,take pictures and video of the vehicle
+action::call back to discuss further,action,call back to discuss further
+action::check for available vehicles,action,check for available vehicles
+action::transfer call to another agent,action,transfer call to another agent
+action::schedule service plan appointment,action,schedule service plan appointment
+action::reschedule service,action,reschedule service
+action::start paperwork,action,start paperwork
+action::offer to buy the car,action,offer to buy the car
+action::transfer warranty,action,transfer warranty
+action::calculate the rof,action,calculate the rof
+action::send pay stubs and vin,action,send pay stubs and vin
+action::offer financing options,action,offer financing options
+action::provide recalibration information,action,provide recalibration information
+action::estimate recalibration duration,action,estimate recalibration duration
+issue::service-booking,issue,service-booking
+action::run some numbers over the phone,action,run some numbers over the phone
+action::transfer to mr. [person_name],action,transfer to mr. [person_name]
+action::look at inventory,action,look at inventory
+action::send link to truck,action,send link to truck
+action::send pictures of truck underside,action,send pictures of truck underside
+issue::vehicle-inventory,issue,vehicle-inventory
+action::pull up a bill sheet,action,pull up a bill sheet
+action::send picture of window sticker,action,send picture of window sticker
+action::fill out finance application,action,fill out finance application
+action::submit finance application,action,submit finance application
+"action::pull the keys and put your hands on that truck, make sure it's there",action,"pull the keys and put your hands on that truck, make sure it's there"
+action::pull up inventory to let you know,action,pull up inventory to let you know
+action::look at the condition and everything,action,look at the condition and everything
+action::lease-pricing,action,lease-pricing
+action::service-booking,action,service-booking
+action::parts-ordering,action,parts-ordering
+action::send picture of driver license,action,send picture of driver license
+action::check stock,action,check stock
+resolution::unresolved,resolution,unresolved
+action::check stock number,action,check stock number
+action::hold vehicle for customer,action,hold vehicle for customer
+action::send specs and payment options,action,send specs and payment options
+action::set up a [time] appointment for some time around [time] or [time],action,set up a [time] appointment for some time around [time] or [time]
+action::check on the availability of that vehicle,action,check on the availability of that vehicle
+action::check on a couple of other things for me,action,check on a couple of other things for me
+action::check on the belts and other maintenance,action,check on the belts and other maintenance
+action::arrange a pre-purchase inspection,action,arrange a pre-purchase inspection
+action::run credit and get approval,action,run credit and get approval
+action::texting customer with vehicle information,action,texting customer with vehicle information
+action::shipping_quote_verification,action,shipping_quote_verification
+action::send document to customer,action,send document to customer
+action::get credit application,action,get credit application
+action::rate lock,action,rate lock
+action::provide_pricing,action,provide_pricing
+action::allocate vehicle,action,allocate vehicle
+action::send spec sheet,action,send spec sheet
+action::set up profile,action,set up profile
+action::send videos and pictures,action,send videos and pictures
+action::reserve car,action,reserve car
+action::trade in car,action,trade in car
+action::offer price reduction,action,offer price reduction
+action::propose trade-in,action,propose trade-in
+action::schedule service,action,schedule service
+action::transfer to service department,action,transfer to service department
+issue::payment-billing,issue,payment-billing
+action::check inventory and try to find the vehicle,action,check inventory and try to find the vehicle
+action::get vin from insurance app,action,get vin from insurance app
+action::perform upgrade,action,perform upgrade
+action::provide price,action,provide price
+action::calculate taxes and shipping,action,calculate taxes and shipping
+action::offer pickup or shipping options,action,offer pickup or shipping options
+action::look up my account,action,look up my account
+action::put on hold,action,put on hold
+action::provide_numbers,action,provide_numbers
+action::test_drive,action,test_drive
+action::take a look at the truck,action,take a look at the truck
+action::offer test drive,action,offer test drive
+action::send a text message,action,send a text message
+action::inquire about trade-in process,action,inquire about trade-in process
+action::provide roadside assistance number,action,provide roadside assistance number
+action::send information on car by text message or email,action,send information on car by text message or email
+action::check on vehicle availability,action,check on vehicle availability
+action::transfer call to fleet manager,action,transfer call to fleet manager
+action::customer inquires about vehicle availability,action,customer inquires about vehicle availability
+action::customer expresses concerns about high interest rates,action,customer expresses concerns about high interest rates
+action::sight unseen appraisal,action,sight unseen appraisal
+action::email vin and miles,action,email vin and miles
+action::inform,action,inform
+action::check-inventory,action,check-inventory
+action::offer-vehicle-options,action,offer-vehicle-options
+action::discuss-pricing,action,discuss-pricing
+action::discuss-trade-in,action,discuss-trade-in
+action::attempted to find a vehicle with the desired specifications,action,attempted to find a vehicle with the desired specifications
+action::offered to have the customer come in and take a look at the vehicle,action,offered to have the customer come in and take a look at the vehicle
+action::attempted to coordinate with the seller of the desired vehicle,action,attempted to coordinate with the seller of the desired vehicle
+action::perform service,action,perform service
+action::provide tracking link,action,provide tracking link
+action::email tracking information,action,email tracking information
+action::send text with tracking link,action,send text with tracking link
+action::pull up the vehicle that they have on your file,action,pull up the vehicle that they have on your file
+action::email you a copy of the window sticker,action,email you a copy of the window sticker
+action::reserve,action,reserve
+action::take credit card info over the phone,action,take credit card info over the phone
+action::in-house financing,action,in-house financing
+action::send pictures of the car,action,send pictures of the car
+action::text customer's email,action,text customer's email
+action::look up the price of a camper,action,look up the price of a camper
+action::check availability of a camper,action,check availability of a camper
+action::price-clarification,action,price-clarification
+action::customer-number-provided,action,customer-number-provided
+action::authorize credit card,action,authorize credit card
+action::quote vehicle lease price,action,quote vehicle lease price
+action::propose alternative deal,action,propose alternative deal
+action::ask_for_pricing_details,action,ask_for_pricing_details
+action::ask_about_sales_promos,action,ask_about_sales_promos
+action::call [organization],action,call [organization]
+action::send information through cell phone,action,send information through cell phone
+action::send confirmation text message,action,send confirmation text message
+action::texting,action,texting
+action::take pictures of the vehicle,action,take pictures of the vehicle
+action::make a profile for you,action,make a profile for you
+action::offer to modify vehicle for customer,action,offer to modify vehicle for customer
+action::transfer customer to sales representative,action,transfer customer to sales representative
+action::quote_price,action,quote_price
+action::send registration and pictures,action,send registration and pictures
+issue::complaint-escalation :: agent-complaint,issue,complaint-escalation :: agent-complaint
+action::take-down-information,action,take-down-information
+action::provide-stock-number,action,provide-stock-number
+action::send credit app,action,send credit app
+issue::service-issue :: service-delay,issue,service-issue :: service-delay
+action::provide_application,action,provide_application
+action::top off oil,action,top off oil
+action::schedule inspection,action,schedule inspection
+action::update account,action,update account
+action::swap the plate,action,swap the plate
+action::search for vehicles,action,search for vehicles
+action::update customer information,action,update customer information
+action::confirm appointment,action,confirm appointment
+action::check email confirmation,action,check email confirmation
+action::check system,action,check system
+action::make an appointment,action,make an appointment
+action::view_vehicle,action,view_vehicle
+action::compare prices,action,compare prices
+action::call when vehicle arrives,action,call when vehicle arrives
+action::swap vehicles,action,swap vehicles
+action::take pictures,action,take pictures
+action::check availability on the lot,action,check availability on the lot
+action::text customer with inventory information,action,text customer with inventory information
+action::check for vehicle availability,action,check for vehicle availability
+action::verify vehicle details,action,verify vehicle details
+action::check for alternative vehicles,action,check for alternative vehicles
+action::take a look at inventory,action,take a look at inventory
+action::check eta on delivery,action,check eta on delivery
+action::verify stock,action,verify stock
+action::text message,action,text message
+action::structure the contract,action,structure the contract
+action::send emails with contract and pin,action,send emails with contract and pin
+action::provide information about the vehicle,action,provide information about the vehicle
+action::call back with more information,action,call back with more information
+action::take videos and pictures,action,take videos and pictures
+action::review application,action,review application
+action::finance on the [money_amount],action,finance on the [money_amount]
+action::get all the credit information over the phone here,action,get all the credit information over the phone here
+action::sent pictures of available vehicles,action,sent pictures of available vehicles
+action::check availability of part,action,check availability of part
+action::reschedule appointment,action,reschedule appointment
+action::schedule_service,action,schedule_service
+action::show options,action,show options
+action::send information,action,send information
+action::provide vehicle options,action,provide vehicle options
+action::pull up vehicle information,action,pull up vehicle information
+action::check for discounts or rebates,action,check for discounts or rebates
+action::run out to get price of black vehicle,action,run out to get price of black vehicle
+action::send link to vehicles,action,send link to vehicles
+action::take a deposit over the phone until it comes in,action,take a deposit over the phone until it comes in
+action::get a number on the car,action,get a number on the car
+action::provide_application_process_link,action,provide_application_process_link
+action::vehicle-inventory,action,vehicle-inventory
+action::vehicle-purchase,action,vehicle-purchase
+action::send email with total cost of car,action,send email with total cost of car
+action::look into feasibility of trade-in,action,look into feasibility of trade-in
+action::part number and po,action,part number and po
+action::cancel service booking,action,cancel service booking
+action::add to deposit list,action,add to deposit list
+action::send documents via email,action,send documents via email
+action::send link for online application,action,send link for online application
+action::video the car,action,video the car
+action::send document,action,send document
+action::set up a vip appointment,action,set up a vip appointment
+action::call back with information,action,call back with information
+action::verify-availability,action,verify-availability
+action::trade,action,trade
+action::find a vehicle in the desired price range,action,find a vehicle in the desired price range

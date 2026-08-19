@@ -1,0 +1,30 @@
+issue_label,action_label,action_outcome,resolution_status,observed_paths,calls,support_eligible
+service-booking :: book-service,reschedule-service,successful,resolved,2,1,False
+account-access,escalate,unknown,unknown,1,1,False
+account-access,transfer,unknown,unknown,1,1,False
+account-access :: account-update,password reset,successful,resolved,1,1,False
+service-booking :: reschedule-service,reschedule-service,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,diagnose the issue with the ac compressor,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,get a price estimate on parts and labor,successful,resolved,1,1,False
+vehicle-information :: vehicle-specifications,order parts for repair,unknown,resolved,1,1,False
+vehicle-inventory :: vehicle-location,take pictures,unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,attempt to resolve issue,unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,lease-pricing,unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,propose alternative deal,unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,quote vehicle lease price,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,call back,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,check availability,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,confirm_availability,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,put a hitch on the car,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,search for a car with under 30 miles,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,take_pictures,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,calculate trade-in value,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,offer,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,price vehicle,successful,unknown,1,1,False
+vehicle-purchase :: purchase-process,provide information,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,send confirmation,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,send registration and pictures,unknown,resolved,1,1,False
+vehicle-purchase :: purchase-process,take order,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,trade,unknown,unknown,1,1,False
+vehicle-purchase :: purchase-process,transfer,successful,resolved,1,1,False
+vehicle-purchase :: purchase-process,transfer,successful,unknown,1,1,False

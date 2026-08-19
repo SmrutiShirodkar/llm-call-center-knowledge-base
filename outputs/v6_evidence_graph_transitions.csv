@@ -1,0 +1,11 @@
+issue_label,action_label,action_outcome,resolution_status,observed_paths,calls,support_eligible
+account-access :: account-update,password reset,successful,resolved,1,1,False
+payment-billing :: payment-failed,research,unknown,unknown,1,1,False
+vehicle-information :: vehicle-specifications,reach out to my supervisor for you so we can go over some more warranty information,successful,resolved,1,1,False
+vehicle-lease :: lease-terms,check for available vehicles,unknown,unknown,1,1,False
+vehicle-lease :: lease-terms,transfer call to another agent,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,check eta on delivery,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,check on availability and some options,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,provide price information,successful,unknown,1,1,False
+vehicle-purchase :: availability-check,take a look at inventory,unknown,unknown,1,1,False
+vehicle-purchase :: availability-check,transfer call,successful,unknown,1,1,False

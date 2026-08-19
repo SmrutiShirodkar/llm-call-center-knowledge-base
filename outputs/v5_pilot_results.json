@@ -1,0 +1,231 @@
+[
+  {
+    "file_id": "1d3b35ced5d6416b81c90cfc5177260f_transcript",
+    "pilot_position": 1,
+    "transcript_words": 818,
+    "pilot_prior_primary_issue": "vehicle-purchase",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v3",
+    "run_timestamp_utc": "2026-08-18T01:49:15.796214+00:00",
+    "extraction_status": "failed",
+    "extraction_error": "OutputParserException: Failed to parse CallExtractionV5 from completion {\"primary_issue\": \"vehicle-purchase\", \"sub_issue\": \"availability-check\", \"issue_evidence\": \"I was looking on your website that you have [ORGANIZATION] Shanna L Le Miniban for the pasture that's on sale?\", \"resolution_status\": \"unresolved\", \"resolution_evidence\": null, \"escalation_transfer\": \"no\", \"callback_promised\": \"yes\", \"repeat_call_flag\": \"yes\", \"explicit_hold_seconds\": 0, \"action_attempts\": [{\"action\": \"check on availability and some options\", \"outcome\": \"unknown\", \"evidence\": \"Let me just check with my [OCCUPATION] to see what the status of that is and check on availability and some options.\"}], \"evidence_spans\": [{\"field\": \"issue\", \"quote\": \"I was looking on your website that you have [ORGANIZATION] Shanna L Le Miniban for the pasture that's on sale?\"}, {\"field\": \"hold_duration\", \"quote\": \"Should only take me [DURATION] [DURATION] [DURATION] [DURATION].\"}]}. Got: 1 validation error for CallExtractionV5\n  Value error, known resolution status requires resolution_evidence [type=value_error, input_value={'primary_issue': 'vehicl...URATION] [DURATION].'}]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/value_error\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+    "extraction_runtime_seconds": 33.75,
+    "validation_flags": [
+      "extraction_failed"
+    ],
+    "validation_passed": false,
+    "uncertainty_flags": [
+      "extraction_failed"
+    ],
+    "uncertainty_level": "high"
+  },
+  {
+    "file_id": "3d50bb14711647f38c3fe98c134041bf_transcript",
+    "pilot_position": 2,
+    "transcript_words": 703,
+    "pilot_prior_primary_issue": "vehicle-inventory",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v3",
+    "run_timestamp_utc": "2026-08-18T01:49:49.572387+00:00",
+    "primary_issue": "vehicle-purchase",
+    "sub_issue": "availability-check",
+    "issue_evidence": "Do you have any forester wildernesses on your lot right now?",
+    "products_services_mentioned": [],
+    "resolution_status": "unknown",
+    "resolution_evidence": null,
+    "action_attempts": [
+      {
+        "action": "transfer",
+        "outcome": "successful",
+        "evidence": "Please hold while I transfer your call."
+      },
+      {
+        "action": "take a look",
+        "outcome": "unknown",
+        "evidence": "Let me take a look. Sorry, my computer is being a little slow."
+      }
+    ],
+    "escalation_transfer": "no",
+    "callback_promised": "yes",
+    "repeat_call_flag": "yes",
+    "explicit_hold_seconds": 0,
+    "evidence_spans": [
+      {
+        "field": "issue",
+        "quote": "Do you have any forester wildernesses on your lot right now?"
+      },
+      {
+        "field": "hold_duration",
+        "quote": "[DURATION] [DURATION] [DURATION] [DURATION]."
+      }
+    ],
+    "extraction_status": "success",
+    "extraction_error": null,
+    "extraction_runtime_seconds": 26.21,
+    "validation_flags": [],
+    "validation_passed": true,
+    "uncertainty_flags": [
+      "resolution_unknown"
+    ],
+    "uncertainty_level": "medium"
+  },
+  {
+    "file_id": "2cfa5c04aeaa4c99baa997220c6c17eb_transcript",
+    "pilot_position": 3,
+    "transcript_words": 1083,
+    "pilot_prior_primary_issue": "vehicle-lease",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v3",
+    "run_timestamp_utc": "2026-08-18T01:50:15.803095+00:00",
+    "extraction_status": "failed",
+    "extraction_error": "OutputParserException: Failed to parse CallExtractionV5 from completion {\"primary_issue\": \"vehicle-lease\", \"sub_issue\": \"lease-pricing\", \"issue_evidence\": \"I'm looking to lease either now in the next [DURATION] [DURATION] depending on what deal that I can get.\", \"resolution_status\": \"unresolved\", \"resolution_evidence\": null, \"escalation_transfer\": \"no\", \"callback_promised\": \"no\", \"repeat_call_flag\": \"no\", \"explicit_hold_seconds\": 0, \"action_attempts\": [{\"action\": \"check for available vehicles\", \"outcome\": \"unknown\", \"evidence\": \"I can definitely check for you.\"}, {\"action\": \"transfer the call to a colleague\", \"outcome\": \"successful\", \"evidence\": \"Let me transfer you to the person's voicemail and then leave a detailed message and he will return your call. Please hold.\"}], \"evidence_spans\": [{\"field\": \"issue\", \"quote\": \"I'm looking to lease either now in the next [DURATION] [DURATION] depending on what deal that I can get.\"}, {\"field\": \"hold_duration\", \"quote\": \"Please hold.\"}]}. Got: 1 validation error for CallExtractionV5\n  Value error, known resolution status requires resolution_evidence [type=value_error, input_value={'primary_issue': 'vehicl...uote': 'Please hold.'}]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/value_error\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+    "extraction_runtime_seconds": 35.89,
+    "validation_flags": [
+      "extraction_failed"
+    ],
+    "validation_passed": false,
+    "uncertainty_flags": [
+      "extraction_failed"
+    ],
+    "uncertainty_level": "high"
+  },
+  {
+    "file_id": "0c6d9d1d95f74325949f51dd352d8c3f_transcript",
+    "pilot_position": 4,
+    "transcript_words": 608,
+    "pilot_prior_primary_issue": "vehicle-information",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v3",
+    "run_timestamp_utc": "2026-08-18T01:50:51.724767+00:00",
+    "extraction_status": "failed",
+    "extraction_error": "OutputParserException: Failed to parse CallExtractionV5 from completion {\"primary_issue\": \"vehicle-information\", \"sub_issue\": null, \"issue_evidence\": \"I called [DURATION] [DURATION] [DURATION] ago trying to find out when the warranty expires from my vehicle, but I haven't heard back from anyone.\", \"resolution_status\": \"resolved\", \"resolution_evidence\": \"So it looks like the basic warranty is good for until [DATE] [DATE], [PHONE_NUMBER] [DATE] [DATE] or 36,000 miles. Ye.\", \"escalation_transfer\": \"no\", \"callback_promised\": \"yes\", \"repeat_call_flag\": \"yes\", \"explicit_hold_seconds\": 0, \"action_attempts\": [{\"action\": \"transfer\", \"outcome\": \"successful\", \"evidence\": \"Now of course our calls are recorded for quality, so it does look like I can actually reach out and try to grab one of my [OCCUPATION] for you right now.\"}, {\"action\": \"callback\", \"outcome\": \"unknown\", \"evidence\": \"Thank you so much. And Ms. [PERSON_NAME], what's a good callback number in case I do have to leave a message?\"}], \"evidence_spans\": [{\"field\": \"issue\", \"quote\": \"I called [DURATION] [DURATION] [DURATION] ago trying to find out when the warranty expires from my vehicle, but I haven't heard back from anyone.\"}, {\"field\": \"resolution\", \"quote\": \"So it looks like the basic warranty is good for until [DATE] [DATE], [PHONE_NUMBER] [DATE] [DATE] or 36,000 miles. Ye.\"}]}. Got: 1 validation error for CallExtractionV5\n  Value error, sub_issue must be valid for primary_issue [type=value_error, input_value={'primary_issue': 'vehicl...or 36,000 miles. Ye.'}]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/value_error\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+    "extraction_runtime_seconds": 47.22,
+    "validation_flags": [
+      "extraction_failed"
+    ],
+    "validation_passed": false,
+    "uncertainty_flags": [
+      "extraction_failed"
+    ],
+    "uncertainty_level": "high"
+  },
+  {
+    "file_id": "2d9725b4024b46f8b72a572928fc671f_transcript",
+    "pilot_position": 5,
+    "transcript_words": 350,
+    "pilot_prior_primary_issue": "service-booking",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v3",
+    "run_timestamp_utc": "2026-08-18T01:51:38.981574+00:00",
+    "primary_issue": "vehicle-information",
+    "sub_issue": "vehicle-specifications",
+    "issue_evidence": "I was just wondering how much of detailing costs.",
+    "products_services_mentioned": [],
+    "resolution_status": "resolved",
+    "resolution_evidence": "So that's the prices right now for details. Thank you.",
+    "action_attempts": [
+      {
+        "action": "schedule service appointment",
+        "outcome": "unknown",
+        "evidence": "You could schedule it with service or."
+      }
+    ],
+    "escalation_transfer": "no",
+    "callback_promised": "yes",
+    "repeat_call_flag": "yes",
+    "explicit_hold_seconds": 0,
+    "evidence_spans": [
+      {
+        "field": "callback",
+        "quote": "Just call back on Tuesday."
+      },
+      {
+        "field": "hold_duration",
+        "quote": "Yeah, okay. Thank you."
+      }
+    ],
+    "extraction_status": "success",
+    "extraction_error": null,
+    "extraction_runtime_seconds": 35.48,
+    "validation_flags": [],
+    "validation_passed": true,
+    "uncertainty_flags": [],
+    "uncertainty_level": "low"
+  },
+  {
+    "file_id": "2a31125d6fb34fb09ea5955c5be07a1f_transcript",
+    "pilot_position": 6,
+    "transcript_words": 3020,
+    "pilot_prior_primary_issue": "account-access",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v3",
+    "run_timestamp_utc": "2026-08-18T01:52:14.470327+00:00",
+    "primary_issue": "account-access",
+    "sub_issue": "account-update",
+    "issue_evidence": "user is unable to access their account due to incorrect password or username.",
+    "products_services_mentioned": [],
+    "resolution_status": "resolved",
+    "resolution_evidence": "user was able to reset their password and gain access to their account.",
+    "action_attempts": [],
+    "escalation_transfer": "no",
+    "callback_promised": "yes",
+    "repeat_call_flag": "no",
+    "explicit_hold_seconds": 0,
+    "evidence_spans": [],
+    "extraction_status": "success",
+    "extraction_error": null,
+    "extraction_runtime_seconds": 72.02,
+    "validation_flags": [],
+    "validation_passed": true,
+    "uncertainty_flags": [],
+    "uncertainty_level": "low"
+  },
+  {
+    "file_id": "1e4bc77e58f64f4cbb0d7ceb12c409c7_transcript",
+    "pilot_position": 7,
+    "transcript_words": 1521,
+    "pilot_prior_primary_issue": "payment-billing",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v3",
+    "run_timestamp_utc": "2026-08-18T01:53:26.533066+00:00",
+    "extraction_status": "failed",
+    "extraction_error": "OutputParserException: Failed to parse CallExtractionV5 from completion {\"primary_issue\": \"payment-billing\", \"sub_issue\": null, \"issue_evidence\": \"I'm trying to make a payment on [ORGANIZATION] and I don't have any information on how to do it and I'm putting the VIN number and everything and it looks like I'm not registered anywhere in there.\", \"resolution_status\": \"unresolved\", \"resolution_evidence\": null, \"escalation_transfer\": \"no\", \"callback_promised\": \"yes\", \"repeat_call_flag\": \"yes\", \"explicit_hold_seconds\": 0, \"action_attempts\": [{\"action\": \"research\", \"outcome\": \"unknown\", \"evidence\": \"Let me put you on a quick hold and try to do some research and see if someone is aware.\"}, {\"action\": \"update\", \"outcome\": \"successful\", \"evidence\": \"He'll reach out tomorrow and give you an update if we have to recontract you.\"}], \"evidence_spans\": [{\"field\": \"issue\", \"quote\": \"I'm trying to make a payment on [ORGANIZATION] and I don't have any information on how to do it and I'm putting the VIN number and everything and it looks like I'm not registered anywhere in there.\"}, {\"field\": \"callback\", \"quote\": \"He'll reach out tomorrow and give you an update if we have to recontract you.\"}]}. Got: 1 validation error for CallExtractionV5\n  Value error, sub_issue must be valid for primary_issue [type=value_error, input_value={'primary_issue': 'paymen...e to recontract you.\"}]}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/value_error\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+    "extraction_runtime_seconds": 57.54,
+    "validation_flags": [
+      "extraction_failed"
+    ],
+    "validation_passed": false,
+    "uncertainty_flags": [
+      "extraction_failed"
+    ],
+    "uncertainty_level": "high"
+  },
+  {
+    "file_id": "3eb2551b219c451298eba7cfee06e5e0_transcript",
+    "pilot_position": 8,
+    "transcript_words": 1553,
+    "pilot_prior_primary_issue": "complaint-escalation",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v3",
+    "run_timestamp_utc": "2026-08-18T01:54:24.081032+00:00",
+    "extraction_status": "failed",
+    "extraction_error": "OutputParserException: Failed to parse CallExtractionV5 from completion {\"primary_issue\": \"vehicle-purchase\", \"sub_issue\": \"pricing-details\", \"issue_evidence\": \"I don't see why something like that, they wouldn't be able to do.\", \"resolution_status\": \"unresolved\", \"resolution_evidence\": null, \"escalation_transfer\": \"no\", \"callback_promised\": \"yes\", \"repeat_call_flag\": \"yes\", \"explicit_hold_seconds\": 0, \"action_attempts\": [{\"action\": \"transfer\", \"outcome\": \"unknown\", \"evidence\": \"I'll text you my business card, and it has my cell phone number on it, and you can just call me on my cell phone.\"}], \"evidence_spans\": []}. Got: 1 validation error for CallExtractionV5\n  Value error, known resolution status requires resolution_evidence [type=value_error, input_value={'primary_issue': 'vehicl...], 'evidence_spans': []}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/value_error\nFor troubleshooting, visit: https://docs.langchain.com/oss/python/langchain/errors/OUTPUT_PARSING_FAILURE ",
+    "extraction_runtime_seconds": 38.97,
+    "validation_flags": [
+      "extraction_failed"
+    ],
+    "validation_passed": false,
+    "uncertainty_flags": [
+      "extraction_failed"
+    ],
+    "uncertainty_level": "high"
+  }
+]

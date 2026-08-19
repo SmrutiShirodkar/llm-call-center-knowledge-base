@@ -1,0 +1,324 @@
+[
+  {
+    "file_id": "1d3b35ced5d6416b81c90cfc5177260f_transcript",
+    "pilot_position": 1,
+    "transcript_words": 818,
+    "pilot_prior_primary_issue": "vehicle-purchase",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v4",
+    "run_timestamp_utc": "2026-08-18T02:21:55.948180+00:00",
+    "run_variant": "validator_abstention_fix",
+    "primary_issue": "vehicle-purchase",
+    "sub_issue": null,
+    "issue_evidence": "I was looking on your website that you have [ORGANIZATION] Shanna L Le Miniban for the pasture that's on sale?",
+    "products_services_mentioned": [],
+    "resolution_status": "unknown",
+    "resolution_evidence": null,
+    "action_attempts": [
+      {
+        "action": "check on availability and some options",
+        "outcome": "unknown",
+        "evidence": "Let me just check with my [OCCUPATION] to see what the status of that is and check on availability and some options."
+      }
+    ],
+    "escalation_transfer": "no",
+    "callback_promised": "yes",
+    "repeat_call_flag": "yes",
+    "explicit_hold_seconds": 0,
+    "evidence_spans": [
+      {
+        "field": "issue",
+        "quote": "I was looking on your website that you have [ORGANIZATION] Shanna L Le Miniban for the pasture that's on sale?"
+      },
+      {
+        "field": "hold_duration",
+        "quote": "Should only take me [DURATION] [DURATION] [DURATION] [DURATION]."
+      }
+    ],
+    "extraction_status": "success",
+    "extraction_error": null,
+    "extraction_runtime_seconds": 33.01,
+    "validation_flags": [],
+    "validation_passed": true,
+    "uncertainty_flags": [
+      "resolution_unknown"
+    ],
+    "uncertainty_level": "medium"
+  },
+  {
+    "file_id": "3d50bb14711647f38c3fe98c134041bf_transcript",
+    "pilot_position": 2,
+    "transcript_words": 703,
+    "pilot_prior_primary_issue": "vehicle-inventory",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v4",
+    "run_timestamp_utc": "2026-08-18T02:22:28.966243+00:00",
+    "run_variant": "validator_abstention_fix",
+    "primary_issue": "vehicle-purchase",
+    "sub_issue": null,
+    "issue_evidence": "Do you have any forester wildernesses on your lot right now?",
+    "products_services_mentioned": [],
+    "resolution_status": "unknown",
+    "resolution_evidence": null,
+    "action_attempts": [],
+    "escalation_transfer": "no",
+    "callback_promised": "yes",
+    "repeat_call_flag": "yes",
+    "explicit_hold_seconds": 0,
+    "evidence_spans": [],
+    "extraction_status": "success",
+    "extraction_error": null,
+    "extraction_runtime_seconds": 12.26,
+    "validation_flags": [],
+    "validation_passed": true,
+    "uncertainty_flags": [
+      "resolution_unknown"
+    ],
+    "uncertainty_level": "medium"
+  },
+  {
+    "file_id": "2cfa5c04aeaa4c99baa997220c6c17eb_transcript",
+    "pilot_position": 3,
+    "transcript_words": 1083,
+    "pilot_prior_primary_issue": "vehicle-lease",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v4",
+    "run_timestamp_utc": "2026-08-18T02:22:41.232204+00:00",
+    "run_variant": "validator_abstention_fix",
+    "primary_issue": "vehicle-lease",
+    "sub_issue": null,
+    "issue_evidence": "I'm looking to lease either now in the next [DURATION] [DURATION] depending on what deal that I can get.",
+    "products_services_mentioned": [],
+    "resolution_status": "unknown",
+    "resolution_evidence": null,
+    "action_attempts": [
+      {
+        "action": "transfer",
+        "outcome": "successful",
+        "evidence": "Let me transfer you to the person's voicemail and then leave a detailed message and he will return your call."
+      }
+    ],
+    "escalation_transfer": "yes",
+    "callback_promised": "no",
+    "repeat_call_flag": "no",
+    "explicit_hold_seconds": 0,
+    "evidence_spans": [],
+    "extraction_status": "success",
+    "extraction_error": null,
+    "extraction_runtime_seconds": 20.42,
+    "validation_flags": [],
+    "validation_passed": true,
+    "uncertainty_flags": [
+      "resolution_unknown"
+    ],
+    "uncertainty_level": "medium"
+  },
+  {
+    "file_id": "0c6d9d1d95f74325949f51dd352d8c3f_transcript",
+    "pilot_position": 4,
+    "transcript_words": 608,
+    "pilot_prior_primary_issue": "vehicle-information",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v4",
+    "run_timestamp_utc": "2026-08-18T02:23:01.655819+00:00",
+    "run_variant": "validator_abstention_fix",
+    "primary_issue": "vehicle-information",
+    "sub_issue": null,
+    "issue_evidence": "I called [DURATION] [DURATION] [DURATION] ago trying to find out when the warranty expires from my vehicle, but I haven't heard back from anyone.",
+    "products_services_mentioned": [],
+    "resolution_status": "resolved",
+    "resolution_evidence": "So it looks like the basic warranty is good for until [DATE] [DATE], [PHONE_NUMBER] [DATE] [DATE] or 36,000 miles. Ye.",
+    "action_attempts": [
+      {
+        "action": "transfer",
+        "outcome": "successful",
+        "evidence": "Now of course our calls are recorded for quality, so it does look like I can actually reach out and try to grab one of my [OCCUPATION] for you right now."
+      },
+      {
+        "action": "callback",
+        "outcome": "unknown",
+        "evidence": "In the event you and I do not speak again, I do want to thank you for calling keeping these on for your service needs. We do appreciate your business."
+      }
+    ],
+    "escalation_transfer": "no",
+    "callback_promised": "yes",
+    "repeat_call_flag": "yes",
+    "explicit_hold_seconds": 0,
+    "evidence_spans": [
+      {
+        "field": "issue",
+        "quote": "I called [DURATION] [DURATION] [DURATION] ago trying to find out when the warranty expires from my vehicle, but I haven't heard back from anyone."
+      },
+      {
+        "field": "resolution",
+        "quote": "So it looks like the basic warranty is good for until [DATE] [DATE], [PHONE_NUMBER] [DATE] [DATE] or 36,000 miles. Ye."
+      }
+    ],
+    "extraction_status": "success",
+    "extraction_error": null,
+    "extraction_runtime_seconds": 31.16,
+    "validation_flags": [],
+    "validation_passed": true,
+    "uncertainty_flags": [],
+    "uncertainty_level": "low"
+  },
+  {
+    "file_id": "2d9725b4024b46f8b72a572928fc671f_transcript",
+    "pilot_position": 5,
+    "transcript_words": 350,
+    "pilot_prior_primary_issue": "service-booking",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v4",
+    "run_timestamp_utc": "2026-08-18T02:23:32.826512+00:00",
+    "run_variant": "validator_abstention_fix",
+    "primary_issue": "vehicle-information",
+    "sub_issue": null,
+    "issue_evidence": "I was just wondering how much of detailing costs.",
+    "products_services_mentioned": [],
+    "resolution_status": "resolved",
+    "resolution_evidence": "So that's the prices right now for details. Thank you.",
+    "action_attempts": [
+      {
+        "action": "provide-pricing-details",
+        "outcome": "successful",
+        "evidence": "A hand wash and wax is $[MONEY_AMOUNT]."
+      },
+      {
+        "action": "schedule-service-appointment",
+        "outcome": "unknown",
+        "evidence": "You could schedule it with service or."
+      }
+    ],
+    "escalation_transfer": "no",
+    "callback_promised": "yes",
+    "repeat_call_flag": "yes",
+    "explicit_hold_seconds": 0,
+    "evidence_spans": [
+      {
+        "field": "issue",
+        "quote": "I was just wondering how much of detailing costs."
+      },
+      {
+        "field": "resolution",
+        "quote": "So that's the prices right now for details. Thank you."
+      }
+    ],
+    "extraction_status": "success",
+    "extraction_error": null,
+    "extraction_runtime_seconds": 22.97,
+    "validation_flags": [],
+    "validation_passed": true,
+    "uncertainty_flags": [],
+    "uncertainty_level": "low"
+  },
+  {
+    "file_id": "2a31125d6fb34fb09ea5955c5be07a1f_transcript",
+    "pilot_position": 6,
+    "transcript_words": 3020,
+    "pilot_prior_primary_issue": "account-access",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v4",
+    "run_timestamp_utc": "2026-08-18T02:23:55.803236+00:00",
+    "run_variant": "validator_abstention_fix",
+    "primary_issue": "account-access",
+    "sub_issue": "account-update",
+    "issue_evidence": "user is unable to access their account due to incorrect password or username.",
+    "products_services_mentioned": [],
+    "resolution_status": "resolved",
+    "resolution_evidence": "user was able to reset their password and gain access to their account.",
+    "action_attempts": [],
+    "escalation_transfer": "no",
+    "callback_promised": "yes",
+    "repeat_call_flag": "no",
+    "explicit_hold_seconds": 0,
+    "evidence_spans": [],
+    "extraction_status": "success",
+    "extraction_error": null,
+    "extraction_runtime_seconds": 87.72,
+    "validation_flags": [],
+    "validation_passed": true,
+    "uncertainty_flags": [],
+    "uncertainty_level": "low"
+  },
+  {
+    "file_id": "1e4bc77e58f64f4cbb0d7ceb12c409c7_transcript",
+    "pilot_position": 7,
+    "transcript_words": 1521,
+    "pilot_prior_primary_issue": "payment-billing",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v4",
+    "run_timestamp_utc": "2026-08-18T02:25:23.578886+00:00",
+    "run_variant": "validator_abstention_fix",
+    "primary_issue": "payment-billing",
+    "sub_issue": null,
+    "issue_evidence": "I'm trying to make a payment on [ORGANIZATION] and I don't have any information on how to do it and I'm putting the VIN number and everything and it looks like I'm not registered anywhere in there.",
+    "products_services_mentioned": [],
+    "resolution_status": "unknown",
+    "resolution_evidence": null,
+    "action_attempts": [
+      {
+        "action": "research",
+        "outcome": "unknown",
+        "evidence": "Let me put you on a quick hold and try to do some research and see if someone is aware."
+      }
+    ],
+    "escalation_transfer": "no",
+    "callback_promised": "yes",
+    "repeat_call_flag": "yes",
+    "explicit_hold_seconds": 0,
+    "evidence_spans": [
+      {
+        "field": "issue",
+        "quote": "I'm trying to make a payment on [ORGANIZATION] and I don't have any information on how to do it and I'm putting the VIN number and everything and it looks like I'm not registered anywhere in there."
+      }
+    ],
+    "extraction_status": "success",
+    "extraction_error": null,
+    "extraction_runtime_seconds": 72.46,
+    "validation_flags": [],
+    "validation_passed": true,
+    "uncertainty_flags": [
+      "resolution_unknown"
+    ],
+    "uncertainty_level": "medium"
+  },
+  {
+    "file_id": "3eb2551b219c451298eba7cfee06e5e0_transcript",
+    "pilot_position": 8,
+    "transcript_words": 1553,
+    "pilot_prior_primary_issue": "complaint-escalation",
+    "extraction_model": "llama3.1:8b",
+    "schema_version": "CallExtractionV5",
+    "prompt_version": "v4",
+    "run_timestamp_utc": "2026-08-18T02:26:36.083491+00:00",
+    "run_variant": "validator_abstention_fix",
+    "primary_issue": "vehicle-purchase",
+    "sub_issue": null,
+    "issue_evidence": "I wanted to ask a question.",
+    "products_services_mentioned": [],
+    "resolution_status": "unknown",
+    "resolution_evidence": null,
+    "action_attempts": [],
+    "escalation_transfer": "no",
+    "callback_promised": "yes",
+    "repeat_call_flag": "yes",
+    "explicit_hold_seconds": 0,
+    "evidence_spans": [],
+    "extraction_status": "success",
+    "extraction_error": null,
+    "extraction_runtime_seconds": 42.27,
+    "validation_flags": [],
+    "validation_passed": true,
+    "uncertainty_flags": [
+      "resolution_unknown"
+    ],
+    "uncertainty_level": "medium"
+  }
+]

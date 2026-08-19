@@ -1,0 +1,42 @@
+node_id,node_type,label
+issue::account-access :: account-update,issue,account-access :: account-update
+resolution::resolved,resolution,resolved
+action::password reset,action,password reset
+outcome::successful,action_outcome,successful
+issue::vehicle-lease :: lease-terms,issue,vehicle-lease :: lease-terms
+resolution::unknown,resolution,unknown
+action::attempt to resolve issue,action,attempt to resolve issue
+outcome::unknown,action_outcome,unknown
+issue::vehicle-purchase :: purchase-process,issue,vehicle-purchase :: purchase-process
+action::offer,action,offer
+action::trade,action,trade
+issue::vehicle-inventory,issue,vehicle-inventory
+issue::other,issue,other
+issue::account-access,issue,account-access
+action::transfer,action,transfer
+action::escalate,action,escalate
+issue::service-booking :: book-service,issue,service-booking :: book-service
+action::reschedule-service,action,reschedule-service
+issue::vehicle-information :: vehicle-specifications,issue,vehicle-information :: vehicle-specifications
+issue::service-booking :: reschedule-service,issue,service-booking :: reschedule-service
+issue::vehicle-purchase :: availability-check,issue,vehicle-purchase :: availability-check
+action::check availability,action,check availability
+action::call back,action,call back
+action::get a price estimate on parts and labor,action,get a price estimate on parts and labor
+action::diagnose the issue with the ac compressor,action,diagnose the issue with the ac compressor
+action::order parts for repair,action,order parts for repair
+action::put a hitch on the car,action,put a hitch on the car
+action::confirm_availability,action,confirm_availability
+action::take_pictures,action,take_pictures
+issue::vehicle-inventory :: vehicle-location,issue,vehicle-inventory :: vehicle-location
+action::take pictures,action,take pictures
+action::price vehicle,action,price vehicle
+action::calculate trade-in value,action,calculate trade-in value
+action::lease-pricing,action,lease-pricing
+action::quote vehicle lease price,action,quote vehicle lease price
+action::propose alternative deal,action,propose alternative deal
+action::provide information,action,provide information
+action::search for a car with under 30 miles,action,search for a car with under 30 miles
+action::send registration and pictures,action,send registration and pictures
+action::take order,action,take order
+action::send confirmation,action,send confirmation

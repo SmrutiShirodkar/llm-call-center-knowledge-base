@@ -1,0 +1,59 @@
+{
+  "purpose": "Diagram-ready registry for V6 extraction and evidence-graph experiments.",
+  "experiments": [
+    {
+      "name": "v4_validator_abstention_pilot",
+      "records": 8,
+      "extraction_success": 8,
+      "validation_passed": 8,
+      "leaf_assignments": 1
+    },
+    {
+      "name": "v5_prompt_leaf_selection_pilot",
+      "records": 8,
+      "extraction_success": 8,
+      "validation_passed": 8,
+      "leaf_assignments": 3
+    },
+    {
+      "name": "v6_candidate_constrained_pilot",
+      "records": 8,
+      "extraction_success": 8,
+      "validation_passed": 8,
+      "verified_leaf_assignments": 8,
+      "graph_nodes": 20,
+      "graph_edges": 32,
+      "graph_path_observations": 12,
+      "fully_observed_paths": 2,
+      "unknown_resolution_paths": 10
+    },
+    {
+      "name": "v6_controlled_batch",
+      "records": 23,
+      "extraction_success": 23,
+      "validation_passed": 23,
+      "verified_leaf_assignments": 20,
+      "leaf_abstentions": 2,
+      "not_applicable_leaf_decisions": 1,
+      "resolved_calls": 7,
+      "unknown_calls": 16,
+      "graph_nodes": 41,
+      "graph_edges": 95,
+      "graph_path_observations": 35,
+      "fully_observed_paths": 11,
+      "unknown_resolution_paths": 23
+    }
+  ],
+  "live_full_run_sources": {
+    "results": "outputs/v6_full_results.json",
+    "telemetry": "outputs/v6_full_run_telemetry.jsonl",
+    "progress": "outputs/v6_full_run_progress.json",
+    "graph_metrics": "outputs/v6_full_graph_metrics.json"
+  },
+  "recommended_diagrams": [
+    "experiment progression: success, validation pass, and verified-leaf coverage",
+    "full-run stage-1 versus leaf-verifier runtime distribution",
+    "uncertainty and resolution-status composition",
+    "evidence graph: supported issue-action-outcome-resolution pathways only"
+  ]
+}
