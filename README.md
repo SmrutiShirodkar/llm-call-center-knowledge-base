@@ -16,6 +16,33 @@ other, without overclaiming causality the data doesn't support.
 The dataset is a public 92k-call auto-insurance customer service transcript set from HuggingFace (see
 References below); this project works with a 600-call subset of it.
 
+## Skills demonstrated
+
+**LLM & GenAI:** LangChain, local LLM inference (Ollama, Llama 3.1 8B), schema-constrained structured output
+(Pydantic), prompt engineering across versioned iterations (V3-V6), evidence-grounded extraction (verbatim
+quote support per claim), hallucination mitigation via closed-set taxonomy design, two-stage extraction with a
+leaf-verification step
+
+**Knowledge Graphs:** LLM-driven entity/relationship extraction, provenance-preserving graph construction
+(issue -> action -> outcome -> resolution), explicit causal-vs-correlational edge labeling, minimum-support
+transition filtering, graph metrics and path analysis
+
+**Evaluation & MLOps discipline:** versioned experiment tracking with comparable metadata across runs
+(extraction success rate, schema validation rate, leaf-assignment coverage), per-call telemetry logging,
+resumable long-running batch jobs, controlled-batch-before-full-scale methodology, self-authored
+production-readiness gap analysis (observability, retries, PII-safe logging, reproducible evaluation without
+manual labels)
+
+**Applied ML/NLP:** unstructured transcript processing, ASR confidence-based quality filtering, embedding/
+clustering tooling (scikit-learn, sentence-transformers) for taxonomy refinement, data-driven scope decisions
+(withholding a field when the source data couldn't support it)
+
+**Software Engineering:** Python, GUI development (Tkinter), reproducible notebook-driven pipeline design,
+modular standalone graph-building library separate from the extraction pipeline
+
+**Privacy & cost-conscious architecture:** on-device inference with zero data egress to third-party APIs,
+explicit cost/throughput tradeoff analysis for local vs. hosted model choices
+
 ## Approach
 
 The project has two parts: an extraction pipeline (notebook) and an evidence-graph builder (standalone module),
@@ -166,29 +193,4 @@ llm-call-center-knowledge-base/
 
 Dataset source: [92k real-world call center scripts (AIxBlock, HuggingFace)](https://huggingface.co/datasets/AIxBlock/92k-real-world-call-center-scripts-english)
 
-## Skills demonstrated
 
-**LLM & GenAI:** LangChain, local LLM inference (Ollama, Llama 3.1 8B), schema-constrained structured output
-(Pydantic), prompt engineering across versioned iterations (V3-V6), evidence-grounded extraction (verbatim
-quote support per claim), hallucination mitigation via closed-set taxonomy design, two-stage extraction with a
-leaf-verification step
-
-**Knowledge Graphs:** LLM-driven entity/relationship extraction, provenance-preserving graph construction
-(issue -> action -> outcome -> resolution), explicit causal-vs-correlational edge labeling, minimum-support
-transition filtering, graph metrics and path analysis
-
-**Evaluation & MLOps discipline:** versioned experiment tracking with comparable metadata across runs
-(extraction success rate, schema validation rate, leaf-assignment coverage), per-call telemetry logging,
-resumable long-running batch jobs, controlled-batch-before-full-scale methodology, self-authored
-production-readiness gap analysis (observability, retries, PII-safe logging, reproducible evaluation without
-manual labels)
-
-**Applied ML/NLP:** unstructured transcript processing, ASR confidence-based quality filtering, embedding/
-clustering tooling (scikit-learn, sentence-transformers) for taxonomy refinement, data-driven scope decisions
-(withholding a field when the source data couldn't support it)
-
-**Software Engineering:** Python, GUI development (Tkinter), reproducible notebook-driven pipeline design,
-modular standalone graph-building library separate from the extraction pipeline
-
-**Privacy & cost-conscious architecture:** on-device inference with zero data egress to third-party APIs,
-explicit cost/throughput tradeoff analysis for local vs. hosted model choices
